@@ -23,6 +23,9 @@ persistence 四个当前窗口辅助任务。源码主体采用原研究仓库�
 代码版本、数据来源和可执行环境分别记录**；当前代码能够执行该协议，不代表
 已知历史精确执行 commit、完整软件环境，或保证重新训练得到相同权重和数字。
 
+统一定稿方案见[项目最终设计计划](docs/plan_abm_ttt_final.md)，涵盖模型、数据、
+辅助任务、流式 TTT、实验与验证设计。
+
 当时的模型架构、数据处理和方案演进计划已收录在
 [docs 文档导航](docs/README.md)，包括
 [`plan_abm_ttt_v_next.md`](docs/archive/8052703/plan_abm_ttt_v_next.md) 和

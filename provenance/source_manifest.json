@@ -494,16 +494,22 @@
   },
   "documentation": {
     "path": "README.md",
-    "base_final_repository_commit": "2c7cf033dbced808bbac85555266ac8854228a71",
-    "sha256": "0dc0f07457271800bd3daf30e1b196dbe70edf34999da9168bfcec5329c24a6c",
+    "base_final_repository_commit": "0ca154e616d99bfd074fd445754c8b25a6b276d4",
+    "sha256": "6ff5fb8b76f652282bc25b9dacf0f7a84f853fd8dc81e80c1ea04289a41b3225",
     "changes": [
-      "Add navigation to historical model/data/TTT design archives"
+      "Add navigation to historical model/data/TTT design archives",
+      "Add the consolidated final design plan and navigation for the selected historical seed_1337 method"
     ],
     "initial_release_documentation": {
       "path": "README.md",
       "source_commit": "21ee5c5da65d230263a269fe9d57041151f9db3e",
       "source_path": "docs/final_seed1337_README.draft.md",
       "sha256": "46b31b35a29547a480d1a8f7344e06f7c3b3b9e05a8a0b3aefc1a1451bca1e6c"
+    },
+    "final_design_plan": {
+      "path": "docs/plan_abm_ttt_final.md",
+      "sha256": "2e2e104003994fd9bf1371c23ee66614f63edc54f8161a09cb49d655092b482a",
+      "source_design_manifest": "provenance/design_documents_manifest.json"
     }
   }
 }

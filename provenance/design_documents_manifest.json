@@ -361,5 +361,44 @@
       "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
       "local_has_uncommitted_changes": false
     }
-  ]
+  ],
+  "final_design_plan": {
+    "path": "docs/plan_abm_ttt_final.md",
+    "title": "项目最终设计计划：ABM DeepLOB 多信号 TTT（历史 seed_1337）",
+    "recorded_utc": "2026-11-23T15:53:44.992489+00:00",
+    "base_final_repository_commit": "0ca154e616d99bfd074fd445754c8b25a6b276d4",
+    "sha256": "2e2e104003994fd9bf1371c23ee66614f63edc54f8161a09cb49d655092b482a",
+    "bytes": 22242,
+    "scope": "Consolidated selected legacy_vnext implementation, frozen protocol, historical Puhti seed_1337 results, and adoption decisions for all ten archived plans.",
+    "source_archive_files": [
+      "docs/archive/8052703/plan_model_baseline.md",
+      "docs/archive/8052703/plan_data_preprocessing.md",
+      "docs/archive/8052703/plan_abm_dataset.md",
+      "docs/archive/8052703/plan_abm_experiments.md",
+      "docs/archive/8052703/ttt_parameter_strategy.md",
+      "docs/archive/8052703/ttt_implementation.md",
+      "docs/archive/8052703/plan_abm_ttt_v_next.md",
+      "docs/archive/8052703/plan_abm_multisignal_microstructure_ttt.md",
+      "docs/archive/8052703/plan_abm_aux_task_candidates.md",
+      "docs/archive/8052703/plan_abm_vnext_aux_engineering.md"
+    ],
+    "implementation_and_evidence_inputs": [
+      "configs/final_seed1337.json",
+      "provenance/source_manifest.json",
+      "results/seed_1337/summary/abm_results.csv",
+      "provenance/metrics_reconstruction.json"
+    ],
+    "review": {
+      "owners": [
+        "agent_1 integration",
+        "agent_3 documentation review",
+        "agent_4 implementation and metric review"
+      ],
+      "relative_links_checked": 37,
+      "all_ten_archived_bodies_unchanged": true,
+      "all_54_source_provenance_records_unchanged": true,
+      "historical_metric_rows_checked": 15,
+      "new_model_or_experiment_execution": false
+    }
+  }
 }
