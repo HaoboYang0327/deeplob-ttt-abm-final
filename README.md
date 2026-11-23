@@ -23,6 +23,12 @@ persistence 四个当前窗口辅助任务。源码主体采用原研究仓库�
 代码版本、数据来源和可执行环境分别记录**；当前代码能够执行该协议，不代表
 已知历史精确执行 commit、完整软件环境，或保证重新训练得到相同权重和数字。
 
+当时的模型架构、数据处理和方案演进计划已收录在
+[docs 文档导航](docs/README.md)，包括
+[`plan_abm_ttt_v_next.md`](docs/archive/8052703/plan_abm_ttt_v_next.md) 和
+[`v_next 四辅助任务工程设计`](docs/archive/8052703/plan_abm_vnext_aux_engineering.md)。
+[归档索引](docs/archive/8052703/README.md)说明各篇历史计划与最终实现的对应关系及参数差异。
+
 ## 1. 目录和使用入口
 
 以下目录仅保留历史 seed_1337 方案、数据、保留源码和已核验的历史输出。

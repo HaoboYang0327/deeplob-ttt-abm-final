@@ -1,0 +1,365 @@
+{
+  "schema_version": "historical-design-documents/v1",
+  "recorded_utc": "2026-11-23T15:32:08.412414+00:00",
+  "source_repository": "https://github.com/HaoboYang0327/Deeplob_ttt",
+  "source_checkout_head": "b37d6357b68ecb434c223f1b579308b68a618416",
+  "source_publication_snapshot": "805270305b5d9f2663a48fab64b3d22c5345443e",
+  "historical_execution_commit": null,
+  "source_snapshot_is_execution_commit_proof": false,
+  "reviewed_markdown_count": 34,
+  "archived_document_count": 10,
+  "archive_scope": "Historical architecture/data/TTT plans and directly related design predecessors; final execution semantics remain in the current README/code/config.",
+  "archive_body_bytes_preserved": true,
+  "archived_files": [
+    {
+      "path": "docs/archive/8052703/plan_model_baseline.md",
+      "source_path": "docs/plan_model_baseline.md",
+      "source_git_blob_sha1": "bc98c783d0f6494c4acebaa79e7673380fb289df",
+      "bytes": 48709,
+      "sha256": "abc21c6dfc84b49f985a4afd73bdafe5c511024cfb8adef5c83cd104e1e37b3e",
+      "local_original_matches_snapshot": true,
+      "content_transformation": "none; original bytes preserved",
+      "role": "backbone_architecture_background",
+      "scope_note": "三组CNN、四分支Inception与LSTM的骨干工程规格；早期单OFI双头。"
+    },
+    {
+      "path": "docs/archive/8052703/plan_data_preprocessing.md",
+      "source_path": "docs/plan_data_preprocessing.md",
+      "source_git_blob_sha1": "c7cac21e8c39e6e16c30b01f9fc01b54ffdbbc0a",
+      "bytes": 26964,
+      "sha256": "aa6e681946e429fe8106c60cd2c1839fd65d989cb048ab247ce543124b85755e",
+      "local_original_matches_snapshot": true,
+      "content_transformation": "none; original bytes preserved",
+      "role": "preprocessing_background",
+      "scope_note": "特征、主标签和有效窗口基础设计；早期市场格式及默认值。"
+    },
+    {
+      "path": "docs/archive/8052703/plan_abm_dataset.md",
+      "source_path": "docs/plan_abm_dataset.md",
+      "source_git_blob_sha1": "20c49892e30d0036ea1399c7347605f810eca40d",
+      "bytes": 10189,
+      "sha256": "3365e3b281b601df663c111cbb391f531f15bdf195687930bb85edc5a79dc228",
+      "local_original_matches_snapshot": true,
+      "content_transformation": "none; original bytes preserved",
+      "role": "abm_data_foundation",
+      "scope_note": "ABM列名适配与episode子集设计；最终schema和划分已冻结。"
+    },
+    {
+      "path": "docs/archive/8052703/plan_abm_experiments.md",
+      "source_path": "docs/plan_abm_experiments.md",
+      "source_git_blob_sha1": "935bee24a5180b6006aeda369e7d11dec5b39d59",
+      "bytes": 9908,
+      "sha256": "21377906b1a460d46596dbad2d5dd7700687c9147cd384a1cd0af7b1f3cd151d",
+      "local_original_matches_snapshot": true,
+      "content_transformation": "none; original bytes preserved",
+      "role": "experiment_framework_background",
+      "scope_note": "Plain/TTT/fine-tune比较框架；早期单OFI实验批次。"
+    },
+    {
+      "path": "docs/archive/8052703/ttt_parameter_strategy.md",
+      "source_path": "docs/ttt_parameter_strategy.md",
+      "source_git_blob_sha1": "a2b9a7af383d8f0a454bcd15f0d1986bda52bff2",
+      "bytes": 19824,
+      "sha256": "73ea4a54d87d772a1165697339785df8687ace887cee688b7c168078aebdc4a5",
+      "local_original_matches_snapshot": true,
+      "content_transformation": "none; original bytes preserved",
+      "role": "adaptation_target_background",
+      "scope_note": "LSTM、BN与Inception参数选择的研究动机。"
+    },
+    {
+      "path": "docs/archive/8052703/ttt_implementation.md",
+      "source_path": "docs/ttt_implementation.md",
+      "source_git_blob_sha1": "ee2f8ddb25554280d845145b090e337df73e9050",
+      "bytes": 15834,
+      "sha256": "caf41114d5566e706f45a13e0d796d42c70e45305bf8cdf535389b346fc9408f",
+      "local_original_matches_snapshot": true,
+      "content_transformation": "none; original bytes preserved",
+      "role": "runtime_background",
+      "scope_note": "检测、状态机、门控与回滚的早期单OFI实现笔记。"
+    },
+    {
+      "path": "docs/archive/8052703/plan_abm_ttt_v_next.md",
+      "source_path": "docs/plan_abm_ttt_v_next.md",
+      "source_git_blob_sha1": "742a090c371cbec5e0d91c561134b7097676e7f7",
+      "bytes": 6116,
+      "sha256": "f7370e30140b23dfbb9e1b1b263212746dc90de51c6ac280bce4b6ef2b1dc347",
+      "local_original_matches_snapshot": true,
+      "content_transformation": "none; original bytes preserved",
+      "role": "parameter_attribution_predecessor",
+      "scope_note": "前置OFI单任务的BN/Inception归因批次E12/E13/E14。"
+    },
+    {
+      "path": "docs/archive/8052703/plan_abm_multisignal_microstructure_ttt.md",
+      "source_path": "docs/plan_abm_multisignal_microstructure_ttt.md",
+      "source_git_blob_sha1": "0180ba44a64a4253716e76a763bb6138a70e376c",
+      "bytes": 34563,
+      "sha256": "10ddd7d1793b326189d4bdb2699a8047c33411110278cb4522ccafb9ebae9968",
+      "local_original_matches_snapshot": true,
+      "content_transformation": "none; original bytes preserved",
+      "role": "multisignal_architecture_predecessor",
+      "scope_note": "100/80双视图、四辅助头与S1/S2/S3架构的原始设计。"
+    },
+    {
+      "path": "docs/archive/8052703/plan_abm_aux_task_candidates.md",
+      "source_path": "docs/plan_abm_aux_task_candidates.md",
+      "source_git_blob_sha1": "9a0ccf64fc863780561364ee0dd230204277b8c0",
+      "bytes": 13841,
+      "sha256": "9cf29350299ed7c3e84c654a3771573fa3f1abf377ca10d412116a3dc7bda587",
+      "local_original_matches_snapshot": true,
+      "content_transformation": "none; original bytes preserved",
+      "role": "task_selection_rationale",
+      "scope_note": "替换microprice/QI/spread的候选任务与选择动机。"
+    },
+    {
+      "path": "docs/archive/8052703/plan_abm_vnext_aux_engineering.md",
+      "source_path": "docs/plan_abm_vnext_aux_engineering.md",
+      "source_git_blob_sha1": "c089721f8d0fc4088a0016b86c79a7a94d1107ad",
+      "bytes": 18438,
+      "sha256": "e2cb68131e741e9d16cde2210510ce9e1169be07c2760768976f217f1de548f1",
+      "local_original_matches_snapshot": true,
+      "content_transformation": "none; original bytes preserved",
+      "role": "direct_auxiliary_engineering",
+      "scope_note": "最终四辅助任务的直接工程设计，保留尚未冻结的原文默认值。"
+    }
+  ],
+  "reviewed_local_documents": [
+    {
+      "source_path": "docs/additional_seed_comparison_findings.zh.md",
+      "title": "两个追加种子的最终比较",
+      "disposition": "excluded_report",
+      "reason": "实验或跨seed结果报告，不是所请求的架构/实现计划原文。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/additional_seed_comparison_protocol.md",
+      "title": "追加随机种子对照：2026 / 3407",
+      "disposition": "excluded_report",
+      "reason": "实验或跨seed结果报告，不是所请求的架构/实现计划原文。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/additional_seed_comparison_report.zh.md",
+      "title": "ABM 多随机种子相似度比较",
+      "disposition": "excluded_report",
+      "reason": "实验或跨seed结果报告，不是所请求的架构/实现计划原文。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/agent_handoffs.md",
+      "title": "Agent Handoffs",
+      "disposition": "excluded_coordination_log",
+      "reason": "协作交接日志。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/dslob_deeplob_regression_reproduction_template.md",
+      "title": "DSLOB DeepLOB Regression Reproduction Template",
+      "disposition": "excluded_other_method",
+      "reason": "DSLOB/partial-horizon独立方案，不属于本次历史架构归档。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/final_abm_delivery_inventory.md",
+      "title": "ABM seed_1337 最终交付清单（准备稿）",
+      "disposition": "excluded_delivery_document",
+      "reason": "收尾草稿或Roihu复现编排，最终仓库已有对应README/来源说明。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/final_seed1337_README.draft.md",
+      "title": "DeepLOB + Multi-signal TTT：ABM 历史 seed_1337",
+      "disposition": "excluded_delivery_document",
+      "reason": "收尾草稿或Roihu复现编排，最终仓库已有对应README/来源说明。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/final_seed1337_protocol.md",
+      "title": "Final ABM seed-1337 reproduction protocol",
+      "disposition": "excluded_delivery_document",
+      "reason": "收尾草稿或Roihu复现编排，最终仓库已有对应README/来源说明。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_advanced.md",
+      "title": "ABM Advanced Plan",
+      "disposition": "excluded_alternative_method",
+      "reason": "后续或替代方案，未被最终legacy_vnext采用。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_aux_task_candidates.md",
+      "title": "ABM Auxiliary Task Candidates for Better Main-Task Alignment",
+      "disposition": "archived",
+      "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_dataset.md",
+      "title": "ABM LOB Simulator Dataset — Preprocessing Specification",
+      "disposition": "archived",
+      "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_delayed_label_adaptation.md",
+      "title": "ABM Delayed-Label Adaptation Plan",
+      "disposition": "excluded_alternative_method",
+      "reason": "后续或替代方案，未被最终legacy_vnext采用。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_experiments.md",
+      "title": "ABM Dataset Experiment Plan",
+      "disposition": "archived",
+      "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_first_passage_adaptation.md",
+      "title": "ABM First-Passage Event Adaptation Plan",
+      "disposition": "excluded_alternative_method",
+      "reason": "后续或替代方案，未被最终legacy_vnext采用。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_multihorizon_adaptation.md",
+      "title": "ABM Multi-Horizon Adaptation Plan",
+      "disposition": "excluded_alternative_method",
+      "reason": "后续或替代方案，未被最终legacy_vnext采用。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_multisignal_microstructure_ttt.md",
+      "title": "ABM Pure TTT: Multi-Signal Microstructure Pseudo-Labels",
+      "disposition": "archived",
+      "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_pure_ttt_boundary_repair.md",
+      "title": "ABM Pure-TTT Boundary Repair Plan",
+      "disposition": "excluded_alternative_method",
+      "reason": "后续或替代方案，未被最终legacy_vnext采用。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_ttt_v_next.md",
+      "title": "ABM TTT v_next Plan: BN + Inception Attribution Batch",
+      "disposition": "archived",
+      "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_abm_vnext_aux_engineering.md",
+      "title": "Engineering Spec: Candidate A & B Auxiliary Tasks",
+      "disposition": "archived",
+      "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_data_preprocessing.md",
+      "title": "Data Preprocessing Plan",
+      "disposition": "archived",
+      "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_dslob_advanced.md",
+      "title": "DSLOB Advanced Plan",
+      "disposition": "excluded_other_method",
+      "reason": "DSLOB/partial-horizon独立方案，不属于本次历史架构归档。",
+      "local_has_uncommitted_changes": true
+    },
+    {
+      "source_path": "docs/plan_dslob_experiments.md",
+      "title": "DSLOB Experiment Plan",
+      "disposition": "excluded_other_method",
+      "reason": "DSLOB/partial-horizon独立方案，不属于本次历史架构归档。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_dslob_final.md",
+      "title": "DSLOB Final Plan",
+      "disposition": "excluded_other_method",
+      "reason": "DSLOB/partial-horizon独立方案，不属于本次历史架构归档。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_dslob_initial.md",
+      "title": "DSLOB Initial Plan",
+      "disposition": "excluded_other_method",
+      "reason": "DSLOB/partial-horizon独立方案，不属于本次历史架构归档。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_experiments.md",
+      "title": "Experiment Plan — DeepLOB-TTT",
+      "disposition": "excluded_duplicate_background",
+      "reason": "早期通用OFI消融矩阵；归档ABM实验计划已覆盖相关比较框架。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_model_baseline.md",
+      "title": "Engineering Specification: DeepLOB Baseline with OFI Auxiliary Task",
+      "disposition": "archived",
+      "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/plan_partial_horizon.md",
+      "title": "Partial-Horizon Label TTT with Shift Detection for DSLOB Mid-Price Movement",
+      "disposition": "excluded_other_method",
+      "reason": "DSLOB/partial-horizon独立方案，不属于本次历史架构归档。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/reports/aggressive_v2_experiment_report.md",
+      "title": "Aggressive v2 Advanced TTT Experiment Report",
+      "disposition": "excluded_report",
+      "reason": "实验或跨seed结果报告，不是所请求的架构/实现计划原文。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/reports/partial_horizon_experiment_report.md",
+      "title": "Partial-Horizon TTT Experiment Report",
+      "disposition": "excluded_report",
+      "reason": "实验或跨seed结果报告，不是所请求的架构/实现计划原文。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/roihu_ssh.md",
+      "title": "Roihu GPU SSH 连接",
+      "disposition": "existing_current_doc",
+      "reason": "最终仓库已有当前Roihu连接说明。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/seed1337_roihu_reproduction_report.md",
+      "title": "Roihu seed_1337 复跑报告",
+      "disposition": "excluded_report",
+      "reason": "实验或跨seed结果报告，不是所请求的架构/实现计划原文。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/seed2026_roihu_results.zh.md",
+      "title": "Roihu seed_2026 实验结果",
+      "disposition": "excluded_report",
+      "reason": "实验或跨seed结果报告，不是所请求的架构/实现计划原文。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/ttt_implementation.md",
+      "title": "TTT Module Implementation Notes",
+      "disposition": "archived",
+      "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
+      "local_has_uncommitted_changes": false
+    },
+    {
+      "source_path": "docs/ttt_parameter_strategy.md",
+      "title": "TTT Parameter Update Strategy for DeepLOB",
+      "disposition": "archived",
+      "reason": "与最终方案直接相关，或属于骨干/数据/适配策略的前置设计。",
+      "local_has_uncommitted_changes": false
+    }
+  ]
+}

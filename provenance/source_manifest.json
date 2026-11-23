@@ -494,8 +494,16 @@
   },
   "documentation": {
     "path": "README.md",
-    "source_commit": "21ee5c5da65d230263a269fe9d57041151f9db3e",
-    "source_path": "docs/final_seed1337_README.draft.md",
-    "sha256": "46b31b35a29547a480d1a8f7344e06f7c3b3b9e05a8a0b3aefc1a1451bca1e6c"
+    "base_final_repository_commit": "2c7cf033dbced808bbac85555266ac8854228a71",
+    "sha256": "0dc0f07457271800bd3daf30e1b196dbe70edf34999da9168bfcec5329c24a6c",
+    "changes": [
+      "Add navigation to historical model/data/TTT design archives"
+    ],
+    "initial_release_documentation": {
+      "path": "README.md",
+      "source_commit": "21ee5c5da65d230263a269fe9d57041151f9db3e",
+      "source_path": "docs/final_seed1337_README.draft.md",
+      "sha256": "46b31b35a29547a480d1a8f7344e06f7c3b3b9e05a8a0b3aefc1a1451bca1e6c"
+    }
   }
 }
