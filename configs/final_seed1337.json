@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "seed": 1337,
+  "task_bundle": "legacy_vnext",
+  "dataset_repository": "git@github.com:HaoboYang0327/lob_abm.git",
+  "dataset_commit": "b547f508834860259e7ee29aced481da05e2a904",
+  "dataset_subdirectory": "results",
+  "train_args": [
+    "--seed", "1337", "--task-bundle", "legacy_vnext",
+    "--window", "100", "--horizon", "50", "--prefix-len", "80",
+    "--batch-size", "64", "--num-workers", "0",
+    "--lr", "0.0001", "--weight-decay", "0.00001",
+    "--max-epochs", "20", "--early-stop-patience", "10",
+    "--lr-reduce-factor", "0.5", "--lr-reduce-patience", "5",
+    "--grad-clip", "1.0", "--volume-scale-k", "10.0",
+    "--ofi-mode", "cumulative", "--ofi-tail-len", "50",
+    "--ofi-neutral-quantile", "0.33", "--depletion-neutral-quantile", "0.33",
+    "--quote-revision-neutral-quantile", "0.33",
+    "--pressure-persistence-threshold", "0.03",
+    "--lambda-aux", "0.15", "0.35", "0.30", "0.20"
+  ],
+  "infer_args": [
+    "--task-bundle", "legacy_vnext", "--window", "100", "--horizon", "50",
+    "--batch-size", "1", "--num-workers", "0", "--volume-scale-k", "10.0",
+    "--threshold-mode", "quantile", "--k-threshold", "3.0",
+    "--quantile-p", "0.99", "--release-k", "2.0", "--release-quantile-p", "0.8",
+    "--buffer-size", "50", "--warmup-steps", "10", "--freeze-k", "5",
+    "--confirm-steps", "1", "--recover-steps", "1",
+    "--candidate-buffer-size", "10", "--reanchor-blend", "1.0",
+    "--eta-base", "0.00003", "--eta-min", "0.000001", "--adapt-steps", "1",
+    "--pullback-lambda", "0.001", "--optimizer-type", "adam", "--grad-clip", "1.0",
+    "--eps-aux", "0.0", "--tau-kl", "0.1", "--gate-mode", "legacy"
+  ],
+  "reset_on_episode_boundary": false,
+  "lr_gating": true,
+  "online_pullback": true,
+  "precision": "IEEE float32; TF32 disabled to match V100 capabilities; no AMP, compilation or DDP",
+  "cuda_matmul_allow_tf32": false,
+  "cudnn_allow_tf32": false,
+  "float32_matmul_precision": "highest",
+  "acceptance": {
+    "declared_before_execution": true,
+    "primary_metric_absolute_tolerance": 0.01,
+    "require_all_15_results": true,
+    "require_data_and_protocol_match": true,
+    "require_ttt_improvement_direction_match": true,
+    "report_exact_equality_separately": true
+  }
+}

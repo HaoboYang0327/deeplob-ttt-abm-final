@@ -1,0 +1,15 @@
+{
+  "scope": "Current supported migration environment; not the historical Puhti environment",
+  "versions": {
+    "torch": "2.10.0+cu130",
+    "numpy": "2.4.4",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0",
+    "pyarrow": "23.0.1"
+  },
+  "python": "3.12",
+  "module": "python-pytorch/2.10",
+  "container": "/appl/soft/manual/aida/aarch64/pytorch/wrappers/2.10-te/container.sif",
+  "precision": "FP32; CUDA matmul/cuDNN TF32 disabled; no AMP or DDP"
+}

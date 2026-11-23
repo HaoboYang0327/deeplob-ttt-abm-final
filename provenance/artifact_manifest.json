@@ -1,0 +1,508 @@
+{
+  "files": [
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_baseline_vnext/multisignal_aux_gen.pkl",
+      "destination": "results/seed_1337/R0_baseline_vnext/multisignal_aux_gen.pkl",
+      "original_bytes": 431,
+      "original_sha256": "b3e25fb9dad9d4edb73c5fa808911fd4051a703a91abdec8ea039e054ee47a7b",
+      "stored_bytes": 431,
+      "stored_sha256": "b3e25fb9dad9d4edb73c5fa808911fd4051a703a91abdec8ea039e054ee47a7b",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_baseline_vnext/train_summary.json",
+      "destination": "results/seed_1337/R0_baseline_vnext/train_summary.json",
+      "original_bytes": 12198,
+      "original_sha256": "4df81dd3e014ac02bd8d667b0dea90a62a23273190a6789bcd2be6a8311504e0",
+      "stored_bytes": 12198,
+      "stored_sha256": "4df81dd3e014ac02bd8d667b0dea90a62a23273190a6789bcd2be6a8311504e0",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_zeroshot_vnext/r1/E0/metrics.json",
+      "destination": "results/seed_1337/R0_zeroshot_vnext/r1/E0/metrics.json",
+      "original_bytes": 2053,
+      "original_sha256": "628e28a59f5ca052acf5f0107481e8a3bbe203a2d9a5066c2b90fe9de78814d9",
+      "stored_bytes": 2053,
+      "stored_sha256": "628e28a59f5ca052acf5f0107481e8a3bbe203a2d9a5066c2b90fe9de78814d9",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_zeroshot_vnext/r1/E0/ttt_results_plain.json",
+      "destination": "results/seed_1337/R0_zeroshot_vnext/r1/E0/ttt_results_plain.json.gz",
+      "original_bytes": 32060073,
+      "original_sha256": "df9c5d986813e03954253dede9f0a9257a3472fe2d96bb62e7952ef446cf06b1",
+      "stored_bytes": 3175706,
+      "stored_sha256": "160399e5384e33184f105293444b4987010c8e187cb3829fca26cd0868c6d44c",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_zeroshot_vnext/r1/E0/ttt_stats_plain.json",
+      "destination": "results/seed_1337/R0_zeroshot_vnext/r1/E0/ttt_stats_plain.json",
+      "original_bytes": 126,
+      "original_sha256": "c23dd4416af15b857bf09a32e4f007fbc56020987808e4096881763145a328a9",
+      "stored_bytes": 126,
+      "stored_sha256": "c23dd4416af15b857bf09a32e4f007fbc56020987808e4096881763145a328a9",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_zeroshot_vnext/r2/E0/metrics.json",
+      "destination": "results/seed_1337/R0_zeroshot_vnext/r2/E0/metrics.json",
+      "original_bytes": 2053,
+      "original_sha256": "f6e1950ef65bc5260971be3b293503655a2b1c102b635ba0d3736075ba0dbfcb",
+      "stored_bytes": 2053,
+      "stored_sha256": "f6e1950ef65bc5260971be3b293503655a2b1c102b635ba0d3736075ba0dbfcb",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_zeroshot_vnext/r2/E0/ttt_results_plain.json",
+      "destination": "results/seed_1337/R0_zeroshot_vnext/r2/E0/ttt_results_plain.json.gz",
+      "original_bytes": 26128026,
+      "original_sha256": "4a7d18deb0423ca06b1ce203daa6e9ce139d010febc248b42c94f0d4fa1b7378",
+      "stored_bytes": 2421333,
+      "stored_sha256": "3078062edfa0bd869097e94345b84fedbcc1cd8d58d69345b6332d49a0c41bc6",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_zeroshot_vnext/r2/E0/ttt_stats_plain.json",
+      "destination": "results/seed_1337/R0_zeroshot_vnext/r2/E0/ttt_stats_plain.json",
+      "original_bytes": 125,
+      "original_sha256": "44ccfe858c3febd99aec1c830ce42383e4bed59801d7a4f54bd06e6f44b90acf",
+      "stored_bytes": 125,
+      "stored_sha256": "44ccfe858c3febd99aec1c830ce42383e4bed59801d7a4f54bd06e6f44b90acf",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_zeroshot_vnext/r3/E0/metrics.json",
+      "destination": "results/seed_1337/R0_zeroshot_vnext/r3/E0/metrics.json",
+      "original_bytes": 2052,
+      "original_sha256": "fd8a6d4846d48aee8c372380b3362db4533fc568548cffd6551ee171397df18e",
+      "stored_bytes": 2052,
+      "stored_sha256": "fd8a6d4846d48aee8c372380b3362db4533fc568548cffd6551ee171397df18e",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_zeroshot_vnext/r3/E0/ttt_results_plain.json",
+      "destination": "results/seed_1337/R0_zeroshot_vnext/r3/E0/ttt_results_plain.json.gz",
+      "original_bytes": 66365009,
+      "original_sha256": "440b0fba0dc976995a8df56568358306557919e9603c70a4f64bbc94f18fe121",
+      "stored_bytes": 6434728,
+      "stored_sha256": "f626099364549c0adabbc0433769cf540b336bf7d9c259621c515b28d099642a",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R0_zeroshot_vnext/r3/E0/ttt_stats_plain.json",
+      "destination": "results/seed_1337/R0_zeroshot_vnext/r3/E0/ttt_stats_plain.json",
+      "original_bytes": 126,
+      "original_sha256": "54cfc561e39967b3e302a559ac3fc82fb3f4460cb439c2a91e9d5d78212a48f9",
+      "stored_bytes": 126,
+      "stored_sha256": "54cfc561e39967b3e302a559ac3fc82fb3f4460cb439c2a91e9d5d78212a48f9",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_finetune_vnext/E2/metrics.json",
+      "destination": "results/seed_1337/R1_finetune_vnext/E2/metrics.json",
+      "original_bytes": 2046,
+      "original_sha256": "304e20a3ea94b5dc7be72ce71b66a557f87ad9107dae5ef87317624780d5919b",
+      "stored_bytes": 2046,
+      "stored_sha256": "304e20a3ea94b5dc7be72ce71b66a557f87ad9107dae5ef87317624780d5919b",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_finetune_vnext/E2/ttt_results_plain.json",
+      "destination": "results/seed_1337/R1_finetune_vnext/E2/ttt_results_plain.json.gz",
+      "original_bytes": 32100722,
+      "original_sha256": "3648a5353d1ad58d12ca8600a6d6c6e040bb21c8ab6e155b6716464b66e01507",
+      "stored_bytes": 3157953,
+      "stored_sha256": "75e7ae24f7737722f885d6c0b8b6c040b1ce0d28c0c43d09c5d599fd5eba68d9",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_finetune_vnext/E2/ttt_stats_plain.json",
+      "destination": "results/seed_1337/R1_finetune_vnext/E2/ttt_stats_plain.json",
+      "original_bytes": 126,
+      "original_sha256": "c8c1af0bf252b1d6986095ce06b8188f5fadf6bac2b4c5ec32753f810abe30f1",
+      "stored_bytes": 126,
+      "stored_sha256": "c8c1af0bf252b1d6986095ce06b8188f5fadf6bac2b4c5ec32753f810abe30f1",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_finetune_vnext/multisignal_aux_gen.pkl",
+      "destination": "results/seed_1337/R1_finetune_vnext/multisignal_aux_gen.pkl",
+      "original_bytes": 431,
+      "original_sha256": "deeb5a81fb8803495317748ffd7db64cb37b5344dfcf276749fa9048033a88ab",
+      "stored_bytes": 431,
+      "stored_sha256": "deeb5a81fb8803495317748ffd7db64cb37b5344dfcf276749fa9048033a88ab",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_finetune_vnext/train_summary.json",
+      "destination": "results/seed_1337/R1_finetune_vnext/train_summary.json",
+      "original_bytes": 12845,
+      "original_sha256": "e4142c4e74b8ebdfc42574fe5074d3290de98b4fa7c73e602b1bfee29f468fb3",
+      "stored_bytes": 12845,
+      "stored_sha256": "e4142c4e74b8ebdfc42574fe5074d3290de98b4fa7c73e602b1bfee29f468fb3",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_ttt_vnext/S1_BN/metrics.json",
+      "destination": "results/seed_1337/R1_ttt_vnext/S1_BN/metrics.json",
+      "original_bytes": 2041,
+      "original_sha256": "0ea4fa25edcbd08d58dab2c817455681d80e1d086030d953c2b86fc0efe0586f",
+      "stored_bytes": 2041,
+      "stored_sha256": "0ea4fa25edcbd08d58dab2c817455681d80e1d086030d953c2b86fc0efe0586f",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_ttt_vnext/S1_BN/ttt_results_ttt.json",
+      "destination": "results/seed_1337/R1_ttt_vnext/S1_BN/ttt_results_ttt.json.gz",
+      "original_bytes": 34299150,
+      "original_sha256": "45db10df26110288521234b90af04f9733eed9a94c365ceb19646cc33221f500",
+      "stored_bytes": 4495020,
+      "stored_sha256": "64f4ddebe33bf89faf65ff23a2909b1b53ec6534fe456324bfe96d55b0e844f1",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "destination": "results/seed_1337/R1_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "original_bytes": 1443,
+      "original_sha256": "a7cee22e064a8d93d64ee3d35714e116c641ad1457be15766417b26200ee1204",
+      "stored_bytes": 1443,
+      "stored_sha256": "a7cee22e064a8d93d64ee3d35714e116c641ad1457be15766417b26200ee1204",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "destination": "results/seed_1337/R1_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "original_bytes": 2061,
+      "original_sha256": "d2cc264bf2de6b825166e6276beb6c0fe60ec72509ac26ccd31645966da9e1d4",
+      "stored_bytes": 2061,
+      "stored_sha256": "d2cc264bf2de6b825166e6276beb6c0fe60ec72509ac26ccd31645966da9e1d4",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json",
+      "destination": "results/seed_1337/R1_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json.gz",
+      "original_bytes": 34268385,
+      "original_sha256": "277d28fa9059e93c1bce50b2217e9115f040e825a2b52ceca329d3d20cf5428a",
+      "stored_bytes": 4480583,
+      "stored_sha256": "962a6b33182c4496f7fb2de7c498b7784acf1cc1f51ff4fca9b0eb6f42c32242",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "destination": "results/seed_1337/R1_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "original_bytes": 1375,
+      "original_sha256": "d9903825b97852224bca5dcfbe33d179f8d9bdac59b223fca2f219aaf4fb549c",
+      "stored_bytes": 1375,
+      "stored_sha256": "d9903825b97852224bca5dcfbe33d179f8d9bdac59b223fca2f219aaf4fb549c",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "destination": "results/seed_1337/R1_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "original_bytes": 2083,
+      "original_sha256": "764567b7908cd306e8cda947a0b5256c92b8b2f1f2544f8695d85c605f4d36cd",
+      "stored_bytes": 2083,
+      "stored_sha256": "764567b7908cd306e8cda947a0b5256c92b8b2f1f2544f8695d85c605f4d36cd",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json",
+      "destination": "results/seed_1337/R1_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json.gz",
+      "original_bytes": 34254070,
+      "original_sha256": "def27c8a3a1bffc010ab4b7a7cd4a7bb1f5dcb1a6ecff4f04020b30e26337211",
+      "stored_bytes": 4443492,
+      "stored_sha256": "e9784c56c9075a6ad96e81ab1bd535952d180627b13c64b3329520279a5e78ce",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R1_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "destination": "results/seed_1337/R1_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "original_bytes": 1382,
+      "original_sha256": "33a43306a039f72389af6fd9f66a2aaec435d5637133ae61c15ff1740850bb34",
+      "stored_bytes": 1382,
+      "stored_sha256": "33a43306a039f72389af6fd9f66a2aaec435d5637133ae61c15ff1740850bb34",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_finetune_vnext/E3/metrics.json",
+      "destination": "results/seed_1337/R2_finetune_vnext/E3/metrics.json",
+      "original_bytes": 2043,
+      "original_sha256": "324147a87b46e0e9e8e446dc34d530c35f10842837600184292078447fdf29e6",
+      "stored_bytes": 2043,
+      "stored_sha256": "324147a87b46e0e9e8e446dc34d530c35f10842837600184292078447fdf29e6",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_finetune_vnext/E3/ttt_results_plain.json",
+      "destination": "results/seed_1337/R2_finetune_vnext/E3/ttt_results_plain.json.gz",
+      "original_bytes": 26145010,
+      "original_sha256": "8994413226f0facfb34566b6484d9fd7dd13ba4b8d11beeb2c720191666b1938",
+      "stored_bytes": 2470604,
+      "stored_sha256": "8635d352552f92131f8a04a0c85dedcecac93ac330fcbc4f5c674209aa567c2e",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_finetune_vnext/E3/ttt_stats_plain.json",
+      "destination": "results/seed_1337/R2_finetune_vnext/E3/ttt_stats_plain.json",
+      "original_bytes": 126,
+      "original_sha256": "c3b11d3f7477a0f04afe33ca6636cf2c47e0157cc7aba63487b08426da6d3cb5",
+      "stored_bytes": 126,
+      "stored_sha256": "c3b11d3f7477a0f04afe33ca6636cf2c47e0157cc7aba63487b08426da6d3cb5",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_finetune_vnext/multisignal_aux_gen.pkl",
+      "destination": "results/seed_1337/R2_finetune_vnext/multisignal_aux_gen.pkl",
+      "original_bytes": 431,
+      "original_sha256": "d4a30adc22075397d3387395550c70f801ba838bc50be0aba8dfde32d99d60b6",
+      "stored_bytes": 431,
+      "stored_sha256": "d4a30adc22075397d3387395550c70f801ba838bc50be0aba8dfde32d99d60b6",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_finetune_vnext/train_summary.json",
+      "destination": "results/seed_1337/R2_finetune_vnext/train_summary.json",
+      "original_bytes": 12900,
+      "original_sha256": "02f42a5c402fd759c11a6b501c05fd08885d2be905864447c0450730d6a47087",
+      "stored_bytes": 12900,
+      "stored_sha256": "02f42a5c402fd759c11a6b501c05fd08885d2be905864447c0450730d6a47087",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_ttt_vnext/S1_BN/metrics.json",
+      "destination": "results/seed_1337/R2_ttt_vnext/S1_BN/metrics.json",
+      "original_bytes": 2038,
+      "original_sha256": "1ac7fe0769f1703c64e6bee3988aea3315e8e9c9395f245e6b757934c7438103",
+      "stored_bytes": 2038,
+      "stored_sha256": "1ac7fe0769f1703c64e6bee3988aea3315e8e9c9395f245e6b757934c7438103",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_ttt_vnext/S1_BN/ttt_results_ttt.json",
+      "destination": "results/seed_1337/R2_ttt_vnext/S1_BN/ttt_results_ttt.json.gz",
+      "original_bytes": 27849498,
+      "original_sha256": "5ef008b8437846058af885c2bea133aabe0457b36632dd0e13d756d4735a0624",
+      "stored_bytes": 3527018,
+      "stored_sha256": "4e92a0ff4a1430524bb6f7be0eae50482f7777ded45e451e509533f36391438e",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "destination": "results/seed_1337/R2_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "original_bytes": 1364,
+      "original_sha256": "3af4abf31ef33f56a8113ffdc3d06a79d9d9edbdbf4e5c77fbba19b826a27945",
+      "stored_bytes": 1364,
+      "stored_sha256": "3af4abf31ef33f56a8113ffdc3d06a79d9d9edbdbf4e5c77fbba19b826a27945",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "destination": "results/seed_1337/R2_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "original_bytes": 2054,
+      "original_sha256": "6b517045d2080a6b97bc10da7b35e9d71a644b8faeeb9a6fbb0e0c57cafa96a8",
+      "stored_bytes": 2054,
+      "stored_sha256": "6b517045d2080a6b97bc10da7b35e9d71a644b8faeeb9a6fbb0e0c57cafa96a8",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json",
+      "destination": "results/seed_1337/R2_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json.gz",
+      "original_bytes": 27838526,
+      "original_sha256": "07ac48fa824929d0db5a2f2c1402ccd18809041ad6e1ded2f5945c8cab28e6d9",
+      "stored_bytes": 3522887,
+      "stored_sha256": "1b2aa7636b3dfd150dcaf6570cb0c5b41d753c73eb2f79431a6ae7e62c297a1a",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "destination": "results/seed_1337/R2_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "original_bytes": 1365,
+      "original_sha256": "d81ff23c3c6c32ff0fce2130aa3a76e39632dc5cfc4fbdc129f3315a0083ff0c",
+      "stored_bytes": 1365,
+      "stored_sha256": "d81ff23c3c6c32ff0fce2130aa3a76e39632dc5cfc4fbdc129f3315a0083ff0c",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "destination": "results/seed_1337/R2_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "original_bytes": 2083,
+      "original_sha256": "56c2358e28989190055b65c6ce636401105ff142fd8dc1f674138d7795e5cc28",
+      "stored_bytes": 2083,
+      "stored_sha256": "56c2358e28989190055b65c6ce636401105ff142fd8dc1f674138d7795e5cc28",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json",
+      "destination": "results/seed_1337/R2_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json.gz",
+      "original_bytes": 27815942,
+      "original_sha256": "61cd155bae56876ce971fd747c781aff5ba1bb7bad831180a5ea88a0415112ab",
+      "stored_bytes": 3499742,
+      "stored_sha256": "a5fab213a6db2b40882360b4d09defb5e0fc71800e16aaf2145681c0512c43b5",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R2_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "destination": "results/seed_1337/R2_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "original_bytes": 1445,
+      "original_sha256": "6d65665a23335d954faf2764ab996dee87f682b408a27d026b7805a60403364c",
+      "stored_bytes": 1445,
+      "stored_sha256": "6d65665a23335d954faf2764ab996dee87f682b408a27d026b7805a60403364c",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_finetune_vnext/E4/metrics.json",
+      "destination": "results/seed_1337/R3_finetune_vnext/E4/metrics.json",
+      "original_bytes": 2045,
+      "original_sha256": "14518536769683cf770af901d41e71a9a275a7b3b2b272da4f614e3eb0a01b0b",
+      "stored_bytes": 2045,
+      "stored_sha256": "14518536769683cf770af901d41e71a9a275a7b3b2b272da4f614e3eb0a01b0b",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_finetune_vnext/E4/ttt_results_plain.json",
+      "destination": "results/seed_1337/R3_finetune_vnext/E4/ttt_results_plain.json.gz",
+      "original_bytes": 66498995,
+      "original_sha256": "b188aa3823c39085b5a205772363c2f1d1bb2d989404bbb1943140a7b8852328",
+      "stored_bytes": 6339718,
+      "stored_sha256": "40deba83f47aeca0500cff216fc47757d7c8ba529a5b1ced3a9117f72d26ce59",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_finetune_vnext/E4/ttt_stats_plain.json",
+      "destination": "results/seed_1337/R3_finetune_vnext/E4/ttt_stats_plain.json",
+      "original_bytes": 126,
+      "original_sha256": "e25ff3ad6b26b7468ca8b922e7ac1ae30de344e4fac27e4c0fbde9efb7e8c7f3",
+      "stored_bytes": 126,
+      "stored_sha256": "e25ff3ad6b26b7468ca8b922e7ac1ae30de344e4fac27e4c0fbde9efb7e8c7f3",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_finetune_vnext/multisignal_aux_gen.pkl",
+      "destination": "results/seed_1337/R3_finetune_vnext/multisignal_aux_gen.pkl",
+      "original_bytes": 431,
+      "original_sha256": "c759e701ee5c9278872bfdeae8719eb8445a63a1db42114c81ea7630b99e7024",
+      "stored_bytes": 431,
+      "stored_sha256": "c759e701ee5c9278872bfdeae8719eb8445a63a1db42114c81ea7630b99e7024",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_finetune_vnext/train_summary.json",
+      "destination": "results/seed_1337/R3_finetune_vnext/train_summary.json",
+      "original_bytes": 12856,
+      "original_sha256": "cdd8b3e0000ea5669b86e1de3044b79acc6089a8ea6a95995e9dee9c3e7e55b8",
+      "stored_bytes": 12856,
+      "stored_sha256": "cdd8b3e0000ea5669b86e1de3044b79acc6089a8ea6a95995e9dee9c3e7e55b8",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_ttt_vnext/S1_BN/metrics.json",
+      "destination": "results/seed_1337/R3_ttt_vnext/S1_BN/metrics.json",
+      "original_bytes": 2037,
+      "original_sha256": "f6f23fa38467ef1d85e562adfbbf46bfa77ef85acaa85dfeab1b13b874c37986",
+      "stored_bytes": 2037,
+      "stored_sha256": "f6f23fa38467ef1d85e562adfbbf46bfa77ef85acaa85dfeab1b13b874c37986",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_ttt_vnext/S1_BN/ttt_results_ttt.json",
+      "destination": "results/seed_1337/R3_ttt_vnext/S1_BN/ttt_results_ttt.json.gz",
+      "original_bytes": 70782241,
+      "original_sha256": "acd6175633cc484f714a8fe5d1ec322edce250bda2240512a062940976629279",
+      "stored_bytes": 9058413,
+      "stored_sha256": "ceabdcfb16f148406dd49d27f98fd83d849587a1e4f6f343ea8d8ec071037777",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "destination": "results/seed_1337/R3_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "original_bytes": 1369,
+      "original_sha256": "326d26dd852db2e666412798bcdf22962b215b5649ec213d19eb737fafa13fba",
+      "stored_bytes": 1369,
+      "stored_sha256": "326d26dd852db2e666412798bcdf22962b215b5649ec213d19eb737fafa13fba",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "destination": "results/seed_1337/R3_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "original_bytes": 2062,
+      "original_sha256": "aae0b4449bfed3046ec6810c826bfb0445a89f618966e2d36ffa5e5e120818a1",
+      "stored_bytes": 2062,
+      "stored_sha256": "aae0b4449bfed3046ec6810c826bfb0445a89f618966e2d36ffa5e5e120818a1",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json",
+      "destination": "results/seed_1337/R3_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json.gz",
+      "original_bytes": 70797682,
+      "original_sha256": "541989e8dbb66361a9db91d45562fb8b7c44b0fabe6b964fa9177aab94bc5697",
+      "stored_bytes": 9059074,
+      "stored_sha256": "614d5ab9919c11c73c2bad72b4058a80d2b27af8dce381d98cb19873a0a70045",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "destination": "results/seed_1337/R3_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "original_bytes": 1373,
+      "original_sha256": "33efff972da3740c3e34113873a9d4129846d154bf54ff10e97436d2f928fc6c",
+      "stored_bytes": 1373,
+      "stored_sha256": "33efff972da3740c3e34113873a9d4129846d154bf54ff10e97436d2f928fc6c",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "destination": "results/seed_1337/R3_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "original_bytes": 2085,
+      "original_sha256": "56c7f61c51f3884ec22985b35f5a5064861d7316c5a03cd250a718dd3042018e",
+      "stored_bytes": 2085,
+      "stored_sha256": "56c7f61c51f3884ec22985b35f5a5064861d7316c5a03cd250a718dd3042018e",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json",
+      "destination": "results/seed_1337/R3_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json.gz",
+      "original_bytes": 70821097,
+      "original_sha256": "e87152d40e67feaa94c6581ef42382d93cf7d164f6ad90dfa163426f5793bc83",
+      "stored_bytes": 8929629,
+      "stored_sha256": "342e1bac90294e4099cd67059543284acee78349c69fc6b675032a4c5ddab2a7",
+      "compression": "gzip; original bytes verified by decompression"
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/R3_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "destination": "results/seed_1337/R3_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "original_bytes": 1443,
+      "original_sha256": "0eb43dbdde65e348c919101badd6e54f7cc34a9d25b71b8ebc39457c6284fc55",
+      "stored_bytes": 1443,
+      "stored_sha256": "0eb43dbdde65e348c919101badd6e54f7cc34a9d25b71b8ebc39457c6284fc55",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/summary/abm_results.csv",
+      "destination": "results/seed_1337/summary/abm_results.csv",
+      "original_bytes": 9483,
+      "original_sha256": "ffadeee606d5cd383acbcbf7392d95bc1688253cee4eb99f25329e5e3e4c9fc9",
+      "stored_bytes": 9483,
+      "stored_sha256": "ffadeee606d5cd383acbcbf7392d95bc1688253cee4eb99f25329e5e3e4c9fc9",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/summary/abm_results.json",
+      "destination": "results/seed_1337/summary/abm_results.json",
+      "original_bytes": 20733,
+      "original_sha256": "7622063603b0e3ed728676a75d3b36ddda926802808ae4593b4529aae32d4407",
+      "stored_bytes": 20733,
+      "stored_sha256": "7622063603b0e3ed728676a75d3b36ddda926802808ae4593b4529aae32d4407",
+      "compression": null
+    },
+    {
+      "source": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337/summary/abm_results.md",
+      "destination": "results/seed_1337/summary/abm_results.md",
+      "original_bytes": 4305,
+      "original_sha256": "4c4ef2f789f5ced673ddb80002582f60be25f69380cff7a426ca5d8d1e03ddb5",
+      "stored_bytes": 4305,
+      "stored_sha256": "4c4ef2f789f5ced673ddb80002582f60be25f69380cff7a426ca5d8d1e03ddb5",
+      "compression": null
+    }
+  ]
+}

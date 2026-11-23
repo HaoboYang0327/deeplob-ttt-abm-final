@@ -1,0 +1,266 @@
+{
+  "reference_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+  "status": "Publication after reported run; not historical execution commit proof",
+  "executed_historical_commit": null,
+  "files": [
+    {
+      "path": "publication_reference_source/.gitignore",
+      "source_path": ".gitignore",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 563,
+      "sha256": "264167794eeb126f247de83a94491451a28ffc889bcc0d3e061d6068e9c72fc5"
+    },
+    {
+      "path": "publication_reference_source/.gitattributes",
+      "source_path": ".gitattributes",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 59,
+      "sha256": "8f7539985cff302c9cd64dc7939582459575fbed8c0075bec7d47c7c991aab5f"
+    },
+    {
+      "path": "publication_reference_source/src/__init__.py",
+      "source_path": "src/__init__.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 59,
+      "sha256": "e66aa352267e55d45e72265a4db21667b6080ae2124975568b41161d61a38ecc"
+    },
+    {
+      "path": "publication_reference_source/src/config/__init__.py",
+      "source_path": "src/config/__init__.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 80,
+      "sha256": "c9f7e357ca967f1051777a48bd2060f4147af047ae4a5b537f3aab92bc10ad37"
+    },
+    {
+      "path": "publication_reference_source/src/config/defaults.py",
+      "source_path": "src/config/defaults.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 4676,
+      "sha256": "f1b48288e4dccc74b06c252fca1b91d619b4977f0bd93657d6b16289f8a9bc30"
+    },
+    {
+      "path": "publication_reference_source/src/data/__init__.py",
+      "source_path": "src/data/__init__.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 279,
+      "sha256": "6d68a31d7618372aaeadc10f85880817299c8759af9bd5760a2e00f4b8db4521"
+    },
+    {
+      "path": "publication_reference_source/src/data/abm_dataset.py",
+      "source_path": "src/data/abm_dataset.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 3848,
+      "sha256": "c07414154745ac57759006f613ee3a64a7fd8034533599ac5d33114200e953a3"
+    },
+    {
+      "path": "publication_reference_source/src/data/mars_dataset.py",
+      "source_path": "src/data/mars_dataset.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 13929,
+      "sha256": "f3b417aacdc1004bd3f2e1fd3ef7ab6c47ea76a97e5dc7ebebb630108ce3e3e7"
+    },
+    {
+      "path": "publication_reference_source/src/data/preprocessing.py",
+      "source_path": "src/data/preprocessing.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 24876,
+      "sha256": "37c570f2bad32ecee00778b546a7e7b6c18f28692c0b93e8b6eaf20250ae77a7"
+    },
+    {
+      "path": "publication_reference_source/src/models/__init__.py",
+      "source_path": "src/models/__init__.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 348,
+      "sha256": "d3abdb6804c6b326b2b48df4236697c2b5efb43701b0b118352ea35ba9324cdf"
+    },
+    {
+      "path": "publication_reference_source/src/models/deeplob.py",
+      "source_path": "src/models/deeplob.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 6600,
+      "sha256": "4f8293c67ac66a47618c71878f9cc666b7e2d1c13a6db4adb81be6ec34711e77"
+    },
+    {
+      "path": "publication_reference_source/src/models/combined.py",
+      "source_path": "src/models/combined.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 4102,
+      "sha256": "4efa5a8e190415681253bf119636e9eb2234d13aca806528a6900ecd7674bb7c"
+    },
+    {
+      "path": "publication_reference_source/src/models/heads.py",
+      "source_path": "src/models/heads.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 811,
+      "sha256": "3b4de6d272dafb0075209f3c52678cb5136ecd5b52fb244cea458ea4ab92df05"
+    },
+    {
+      "path": "publication_reference_source/src/training/__init__.py",
+      "source_path": "src/training/__init__.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 488,
+      "sha256": "68e10aa1f42152106943ab6f106d38b6f97e068b0435720909f2795c2099110f"
+    },
+    {
+      "path": "publication_reference_source/src/training/trainer.py",
+      "source_path": "src/training/trainer.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 19478,
+      "sha256": "060b36547a42f8704d54e4eef3e3b946edfedbe04604fe375e0aaedb585d7f67"
+    },
+    {
+      "path": "publication_reference_source/src/training/metrics.py",
+      "source_path": "src/training/metrics.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 3952,
+      "sha256": "0f0a47607ade3bf68b9bd7073b1dd0736cad5f88778b806b6e81aca5e32dd474"
+    },
+    {
+      "path": "publication_reference_source/src/training/losses.py",
+      "source_path": "src/training/losses.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 3101,
+      "sha256": "d06bf5e1510d490d0d0f072407de18739431c83af1e876df91fc3398b7b41c30"
+    },
+    {
+      "path": "publication_reference_source/src/training/multi_signal_bundle.py",
+      "source_path": "src/training/multi_signal_bundle.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 4059,
+      "sha256": "b4652acd1fdb995bc1ba47fa00eb79d610d6e6985d7b03bb0a34449fe4da68c3"
+    },
+    {
+      "path": "publication_reference_source/src/training/multi_signal_aux_label.py",
+      "source_path": "src/training/multi_signal_aux_label.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 22994,
+      "sha256": "767cd6b742c566fee2d7130bb3d02de84d9c92e2f84716936c7bfc4990a2a1ac"
+    },
+    {
+      "path": "publication_reference_source/src/ttt/__init__.py",
+      "source_path": "src/ttt/__init__.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 1043,
+      "sha256": "c8e3044390210e8ee500c4a738d1bdcd7dc65517847c23f02a9940a28e12a16c"
+    },
+    {
+      "path": "publication_reference_source/src/ttt/infer_multisignal.py",
+      "source_path": "src/ttt/infer_multisignal.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 21872,
+      "sha256": "d64e2aa5683af8418c9f7b1144828dee1876e31786be5f2c122b4c5754b7973a"
+    },
+    {
+      "path": "publication_reference_source/src/ttt/multi_signal_adapter.py",
+      "source_path": "src/ttt/multi_signal_adapter.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 28302,
+      "sha256": "8bfb8bf6029bef373719c5b37bbc464805cd0a388b32f33bf127cfbc73c47c15"
+    },
+    {
+      "path": "publication_reference_source/src/ttt/shift_detection.py",
+      "source_path": "src/ttt/shift_detection.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 21564,
+      "sha256": "630cd62c29c56853b65dc9fe0779fbcbac159b644d67f3a30611028d125b42a6"
+    },
+    {
+      "path": "publication_reference_source/src/ttt/lr_gating.py",
+      "source_path": "src/ttt/lr_gating.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 3775,
+      "sha256": "aa8a701dcab02b671e4f86e5a9770752e2257761f049a77146927a9893c468a4"
+    },
+    {
+      "path": "publication_reference_source/src/ttt/adapt_lstm.py",
+      "source_path": "src/ttt/adapt_lstm.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 20808,
+      "sha256": "21fa4fc72b91f1b368ca5d3a1c0f3ad498581bd9a5df5f58a30735956a1fae10"
+    },
+    {
+      "path": "publication_reference_source/scripts/abm_common.py",
+      "source_path": "scripts/abm_common.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 6151,
+      "sha256": "f9973346151961749ba7cbd8d1e46feda7a373d53163645666f9712ba3f6b1ec"
+    },
+    {
+      "path": "publication_reference_source/scripts/train_abm_multisignal.py",
+      "source_path": "scripts/train_abm_multisignal.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 22327,
+      "sha256": "14e26094328f2a9bc63a821c60c2aa307d9b3f5f6036bd3a6394a699fcd77f46"
+    },
+    {
+      "path": "publication_reference_source/scripts/infer_abm_multisignal_ttt.py",
+      "source_path": "scripts/infer_abm_multisignal_ttt.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 18827,
+      "sha256": "1861af91df0d1dac38bc61a697e9d11a92484aa15d8a714fc5e41860290b29b1"
+    },
+    {
+      "path": "publication_reference_source/scripts/summarize_abm_results.py",
+      "source_path": "scripts/summarize_abm_results.py",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 21078,
+      "sha256": "a6087539b4555947582d8311a94a1bc2069c2043ee14f02a93699f469187ef55"
+    },
+    {
+      "path": "publication_reference_source/scripts/run_abm_multisignal_vnext_workflow.sh",
+      "source_path": "scripts/run_abm_multisignal_vnext_workflow.sh",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 2318,
+      "sha256": "17c2b363cbc3ccc218a34f9901cb815d6d68cf6603383fa1da76dee573a110a2"
+    },
+    {
+      "path": "publication_reference_source/scripts/run_abm_multisignal_vnext_seed_sweep.sh",
+      "source_path": "scripts/run_abm_multisignal_vnext_seed_sweep.sh",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 2119,
+      "sha256": "914efbee2e968f481c87bfd6dd26c69e5cfc422a5686ba318ad1a69ff66b66c5"
+    },
+    {
+      "path": "publication_reference_source/puhti/requirements_puhti.txt",
+      "source_path": "puhti/requirements_puhti.txt",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 138,
+      "sha256": "7c211c4f99d5d80a5123aa842a8f9adff2f8722de1ed0309081f5958c9a56541"
+    },
+    {
+      "path": "publication_reference_source/puhti/setup_env.sh",
+      "source_path": "puhti/setup_env.sh",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 2111,
+      "sha256": "f70e468a4d6aaa4ed482a36207f6fbba80d6d4f4ecf51133b2d44111f7aa6080"
+    },
+    {
+      "path": "publication_reference_source/puhti/train_abm_multisignal_vnext.slurm",
+      "source_path": "puhti/train_abm_multisignal_vnext.slurm",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 2448,
+      "sha256": "428502715a3b53bcbb0e346aafd20ff1fe52882617f7cd9cc1b6cc85f201645e"
+    },
+    {
+      "path": "publication_reference_source/puhti/infer_abm_multisignal_vnext.slurm",
+      "source_path": "puhti/infer_abm_multisignal_vnext.slurm",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 1925,
+      "sha256": "d2f9ce72566141da3ba168ebbe63cb04c05f1d0fc04669b9b5e5ea4b758879a1"
+    },
+    {
+      "path": "publication_reference_source/puhti/submit_abm_multisignal_vnext_pipeline.sh",
+      "source_path": "puhti/submit_abm_multisignal_vnext_pipeline.sh",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 12320,
+      "sha256": "050327909c56c24176f04fd3cfe5d8ada4b6248b2f4a84566c1c30283df40c15"
+    },
+    {
+      "path": "publication_reference_source/puhti/submit_abm_multisignal_vnext_seed_sweep.sh",
+      "source_path": "puhti/submit_abm_multisignal_vnext_seed_sweep.sh",
+      "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "bytes": 5766,
+      "sha256": "fed42bb638ad8ceb05c26f09bb17bd3e92c6839b61d93d327e8093841222e8c5"
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "checkpoint_path": "/scratch/project_2017700/deeplob_ttt_outputs/abm_multisignal_ttt_vnext_seed_sweep/seed_1337/R1_finetune_vnext/checkpoints/best_checkpoint.pt",
+  "checkpoint_sha256": "05bea39a733515400694f407e46d3657f7d0ee63457e4df6db5b045750dfb67e",
+  "aux_gen_path": "/scratch/project_2017700/deeplob_ttt_outputs/abm_multisignal_ttt_vnext_seed_sweep/seed_1337/R1_finetune_vnext/multisignal_aux_gen.pkl",
+  "model_variant": "deeplob_multi_aux",
+  "split_dir": "/scratch/project_2017700/ABM_Datasets/test_r1",
+  "train_episodes": [
+    "episode_000",
+    "episode_001",
+    "episode_002",
+    "episode_003",
+    "episode_004",
+    "episode_005",
+    "episode_006",
+    "episode_007",
+    "episode_008",
+    "episode_009",
+    "episode_010",
+    "episode_011",
+    "episode_012",
+    "episode_013",
+    "episode_014",
+    "episode_015",
+    "episode_016",
+    "episode_017",
+    "episode_018",
+    "episode_019",
+    "episode_020",
+    "episode_021",
+    "episode_022",
+    "episode_023",
+    "episode_024",
+    "episode_025",
+    "episode_026",
+    "episode_027",
+    "episode_028",
+    "episode_029",
+    "episode_030",
+    "episode_031",
+    "episode_032",
+    "episode_033",
+    "episode_034",
+    "episode_035",
+    "episode_036",
+    "episode_037",
+    "episode_038",
+    "episode_039",
+    "episode_040",
+    "episode_041",
+    "episode_042",
+    "episode_043",
+    "episode_044",
+    "episode_045",
+    "episode_046",
+    "episode_047",
+    "episode_048",
+    "episode_049",
+    "episode_050",
+    "episode_051",
+    "episode_052",
+    "episode_053",
+    "episode_054",
+    "episode_055",
+    "episode_056",
+    "episode_057",
+    "episode_058",
+    "episode_059"
+  ],
+  "val_episodes": [
+    "episode_060",
+    "episode_061",
+    "episode_062",
+    "episode_063",
+    "episode_064",
+    "episode_065",
+    "episode_066",
+    "episode_067",
+    "episode_068",
+    "episode_069"
+  ],
+  "seed": 1337,
+  "resume": {
+    "resume_path": "/scratch/project_2017700/deeplob_ttt_outputs/abm_multisignal_ttt_vnext_seed_sweep/seed_1337/R0_baseline_vnext/checkpoints/best_checkpoint.pt",
+    "loaded_key_count": 78,
+    "loaded_keys_preview": [
+      "backbone.conv_block1.0.weight",
+      "backbone.conv_block1.1.weight",
+      "backbone.conv_block1.1.bias",
+      "backbone.conv_block1.1.running_mean",
+      "backbone.conv_block1.1.running_var",
+      "backbone.conv_block1.1.num_batches_tracked",
+      "backbone.conv_block1.3.weight",
+      "backbone.conv_block1.4.weight",
+      "backbone.conv_block1.4.bias",
+      "backbone.conv_block1.4.running_mean"
+    ]
+  },
+  "volume_scale_k": 10.0,
+  "aux_gen_config": {
+    "prefix_len": 80,
+    "ofi_mode": "cumulative",
+    "ofi_tail_len": 50,
+    "ofi_neutral_quantile": 0.33,
+    "volume_scale_k": 10.0,
+    "depletion_neutral_quantile": 0.33,
+    "quote_revision_neutral_quantile": 0.33,
+    "pressure_persistence_threshold": 0.03,
+    "ofi_threshold": 2.4261977553367617,
+    "depletion_threshold": 0.0,
+    "quote_revision_threshold": 0.0
+  },
+  "lambda_aux": [
+    0.15,
+    0.35,
+    0.3,
+    0.2
+  ],
+  "train_label_audit": {
+    "n_samples": 197954,
+    "ofi": {
+      "counts": [
+        65929,
+        65325,
+        66700
+      ],
+      "fractions": [
+        0.33305212322054617,
+        0.3300009093021611,
+        0.3369469674772927
+      ],
+      "dominant_fraction": 0.3369469674772927,
+      "is_imbalanced": false
+    },
+    "depletion": {
+      "counts": [
+        66799,
+        65698,
+        65457
+      ],
+      "fractions": [
+        0.3374470836659022,
+        0.3318851854471241,
+        0.33066773088697377
+      ],
+      "dominant_fraction": 0.3374470836659022,
+      "is_imbalanced": false
+    },
+    "quote_revision": {
+      "counts": [
+        60780,
+        76386,
+        60788
+      ],
+      "fractions": [
+        0.3070410297341807,
+        0.3858775271022561,
+        0.30708144316356323
+      ],
+      "dominant_fraction": 0.3858775271022561,
+      "is_imbalanced": false
+    },
+    "pressure_persistence": {
+      "counts": [
+        59073,
+        78079,
+        60802
+      ],
+      "fractions": [
+        0.29841781423967184,
+        0.39443001909534536,
+        0.3071521666649828
+      ],
+      "dominant_fraction": 0.39443001909534536,
+      "is_imbalanced": false
+    }
+  },
+  "val_label_audit": {
+    "n_samples": 33135,
+    "ofi": {
+      "counts": [
+        10968,
+        11453,
+        10714
+      ],
+      "fractions": [
+        0.33100950656405614,
+        0.34564659725365926,
+        0.3233438961822846
+      ],
+      "dominant_fraction": 0.34564659725365926,
+      "is_imbalanced": false
+    },
+    "depletion": {
+      "counts": [
+        10919,
+        11233,
+        10983
+      ],
+      "fractions": [
+        0.3295307077108797,
+        0.33900709219858155,
+        0.33146220009053873
+      ],
+      "dominant_fraction": 0.33900709219858155,
+      "is_imbalanced": false
+    },
+    "quote_revision": {
+      "counts": [
+        10233,
+        12889,
+        10013
+      ],
+      "fractions": [
+        0.30882752376641015,
+        0.3889844575222574,
+        0.30218801871133244
+      ],
+      "dominant_fraction": 0.3889844575222574,
+      "is_imbalanced": false
+    },
+    "pressure_persistence": {
+      "counts": [
+        10067,
+        13341,
+        9727
+      ],
+      "fractions": [
+        0.3038177154066697,
+        0.4026256224535989,
+        0.2935566621397314
+      ],
+      "dominant_fraction": 0.4026256224535989,
+      "is_imbalanced": false
+    }
+  },
+  "cross_regime_label_audit": {
+    "test_r0": {
+      "n_samples": 35994,
+      "ofi": {
+        "counts": [
+          8668,
+          18323,
+          9003
+        ],
+        "fractions": [
+          0.2408179140967939,
+          0.5090570650663999,
+          0.25012502083680616
+        ],
+        "dominant_fraction": 0.5090570650663999,
+        "is_imbalanced": false
+      },
+      "depletion": {
+        "counts": [
+          9151,
+          17678,
+          9165
+        ],
+        "fractions": [
+          0.254236817247319,
+          0.491137411790854,
+          0.254625770961827
+        ],
+        "dominant_fraction": 0.491137411790854,
+        "is_imbalanced": false
+      },
+      "quote_revision": {
+        "counts": [
+          4736,
+          26043,
+          5215
+        ],
+        "fractions": [
+          0.13157748513641163,
+          0.7235372562093683,
+          0.14488525865422014
+        ],
+        "dominant_fraction": 0.7235372562093683,
+        "is_imbalanced": false
+      },
+      "pressure_persistence": {
+        "counts": [
+          4644,
+          26780,
+          4570
+        ],
+        "fractions": [
+          0.12902150358393066,
+          0.7440128910373951,
+          0.1269656053786742
+        ],
+        "dominant_fraction": 0.7440128910373951,
+        "is_imbalanced": false
+      }
+    },
+    "test_r1": {
+      "n_samples": 33158,
+      "ofi": {
+        "counts": [
+          11183,
+          10569,
+          11406
+        ],
+        "fractions": [
+          0.33726400868568673,
+          0.31874660715362807,
+          0.3439893841606852
+        ],
+        "dominant_fraction": 0.3439893841606852,
+        "is_imbalanced": false
+      },
+      "depletion": {
+        "counts": [
+          11321,
+          10819,
+          11018
+        ],
+        "fractions": [
+          0.34142590023523733,
+          0.3262862657578865,
+          0.33228783400687617
+        ],
+        "dominant_fraction": 0.34142590023523733,
+        "is_imbalanced": false
+      },
+      "quote_revision": {
+        "counts": [
+          10346,
+          12454,
+          10358
+        ],
+        "fractions": [
+          0.3120212316786296,
+          0.3755956330297364,
+          0.312383135291634
+        ],
+        "dominant_fraction": 0.3755956330297364,
+        "is_imbalanced": false
+      },
+      "pressure_persistence": {
+        "counts": [
+          10269,
+          12826,
+          10063
+        ],
+        "fractions": [
+          0.309699016828518,
+          0.38681464503287294,
+          0.3034863381386091
+        ],
+        "dominant_fraction": 0.38681464503287294,
+        "is_imbalanced": false
+      }
+    },
+    "test_r2": {
+      "n_samples": 26982,
+      "ofi": {
+        "counts": [
+          12106,
+          4669,
+          10207
+        ],
+        "fractions": [
+          0.44866948335927653,
+          0.17304128678378178,
+          0.3782892298569417
+        ],
+        "dominant_fraction": 0.44866948335927653,
+        "is_imbalanced": false
+      },
+      "depletion": {
+        "counts": [
+          9245,
+          7377,
+          10360
+        ],
+        "fractions": [
+          0.34263583129493735,
+          0.2734044918834779,
+          0.38395967682158477
+        ],
+        "dominant_fraction": 0.38395967682158477,
+        "is_imbalanced": false
+      },
+      "quote_revision": {
+        "counts": [
+          5834,
+          12804,
+          8344
+        ],
+        "fractions": [
+          0.2162182195537766,
+          0.47453858127640647,
+          0.3092431991698169
+        ],
+        "dominant_fraction": 0.47453858127640647,
+        "is_imbalanced": false
+      },
+      "pressure_persistence": {
+        "counts": [
+          4346,
+          17092,
+          5544
+        ],
+        "fractions": [
+          0.16107034319175748,
+          0.6334593432658809,
+          0.2054703135423616
+        ],
+        "dominant_fraction": 0.6334593432658809,
+        "is_imbalanced": false
+      }
+    },
+    "test_r3": {
+      "n_samples": 68632,
+      "ofi": {
+        "counts": [
+          25533,
+          17736,
+          25363
+        ],
+        "fractions": [
+          0.372027625597389,
+          0.25842172747406456,
+          0.36955064692854644
+        ],
+        "dominant_fraction": 0.372027625597389,
+        "is_imbalanced": false
+      },
+      "depletion": {
+        "counts": [
+          20397,
+          19113,
+          29122
+        ],
+        "fractions": [
+          0.297193728872829,
+          0.278485254691689,
+          0.424321016435482
+        ],
+        "dominant_fraction": 0.424321016435482,
+        "is_imbalanced": false
+      },
+      "quote_revision": {
+        "counts": [
+          22221,
+          23351,
+          23060
+        ],
+        "fractions": [
+          0.32377025294323347,
+          0.3402348758596573,
+          0.33599487119710925
+        ],
+        "dominant_fraction": 0.3402348758596573,
+        "is_imbalanced": false
+      },
+      "pressure_persistence": {
+        "counts": [
+          14200,
+          40529,
+          13903
+        ],
+        "fractions": [
+          0.2069005711621401,
+          0.5905262851148152,
+          0.20257314372304464
+        ],
+        "dominant_fraction": 0.5905262851148152,
+        "is_imbalanced": false
+      }
+    }
+  },
+  "cross_regime_label_audit_checks": {
+    "passed": true,
+    "hard_errors": [],
+    "soft_warnings": [
+      "test_r0/quote_revision: neutral fraction 0.7235 exceeds 0.60.",
+      "test_r0/pressure_persistence: neutral fraction 0.7440 exceeds 0.60.",
+      "test_r2/pressure_persistence: neutral fraction 0.6335 exceeds 0.60."
+    ]
+  },
+  "locked_test_splits": {
+    "test_r0": {
+      "episodes": [
+        "episode_070",
+        "episode_071",
+        "episode_072",
+        "episode_073",
+        "episode_074",
+        "episode_075",
+        "episode_076",
+        "episode_077",
+        "episode_078",
+        "episode_079"
+      ],
+      "n_windows": 35994
+    },
+    "test_r1": {
+      "episodes": [
+        "episode_070",
+        "episode_071",
+        "episode_072",
+        "episode_073",
+        "episode_074",
+        "episode_075",
+        "episode_076",
+        "episode_077",
+        "episode_078",
+        "episode_079"
+      ],
+      "n_windows": 33158
+    },
+    "test_r2": {
+      "episodes": [
+        "episode_070",
+        "episode_071",
+        "episode_072",
+        "episode_073",
+        "episode_074",
+        "episode_075",
+        "episode_076",
+        "episode_077",
+        "episode_078",
+        "episode_079"
+      ],
+      "n_windows": 26982
+    },
+    "test_r3": {
+      "episodes": [
+        "episode_070",
+        "episode_071",
+        "episode_072",
+        "episode_073",
+        "episode_074",
+        "episode_075",
+        "episode_076",
+        "episode_077",
+        "episode_078",
+        "episode_079"
+      ],
+      "n_windows": 68632
+    }
+  },
+  "train_validation_passed_episode_count": 60,
+  "train_total_episode_count": 60,
+  "val_validation_passed_episode_count": 10,
+  "val_total_episode_count": 10,
+  "best_epoch": 1,
+  "best_val_main_f1": 0.711632893492936,
+  "best_val_main_acc": 0.6767768220914441,
+  "best_val_acc_ofi": 0.5805039987928172,
+  "best_val_acc_depletion": 0.7673457069563905,
+  "best_val_acc_quote_revision": 0.5821035159197223,
+  "best_val_acc_pressure_persistence": 0.5592274030481365
+}

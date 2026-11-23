@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/HaoboYang0327/lob_abm",
+  "commit": "b547f508834860259e7ee29aced481da05e2a904",
+  "prepared_utc": "2026-11-23T10:05:03.068479+00:00",
+  "license": "MIT; original LICENSE preserved",
+  "historical_generator_execution_commit": null,
+  "historical_julia_version": null,
+  "historical_resolved_dependency_versions": null,
+  "julia_executed": false,
+  "byte_identical_regeneration_claim": false,
+  "excluded": [
+    "results*",
+    "__pycache__",
+    "*.pyc",
+    "*.pyo"
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "source_path": "LICENSE",
+      "sha256": "88dec14197fa36679844511d08e3832fc1c7051ce4e7e3135c90ab79a786edfe",
+      "bytes": 1072,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "42c19763946cd8a464d9833541c05ec1f3d325e3",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "Project.toml",
+      "source_path": "Project.toml",
+      "sha256": "ad343bfac679b8d993ce22565a007303ac54c97575ffa4d97d2173b6ead3c413",
+      "bytes": 619,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "1c075e4c3a8cb32999dd429f20b0fd22bf343354",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "README.md",
+      "source_path": null,
+      "sha256": "3b4fcb7e40ba93a9866677d0f8eec152b3640cd4efa184e6e5e94a1fd1c10cb2",
+      "bytes": 1697,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "verification": "Packaging provenance; original README preserved separately"
+    },
+    {
+      "path": "README.upstream.md",
+      "source_path": "README.md",
+      "sha256": "93c3a30e94166f34a712abec13a7a4b75977fb55f832000e008c1a9c337374a6",
+      "bytes": 4058,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "51bfc453bbda6e92103ba31087040da911a3d9bc",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "examples/chart_fundamental.jl",
+      "source_path": "examples/chart_fundamental.jl",
+      "sha256": "c27a58c9449fca92b42a5393eabd5480db8c5d2a79bc927070322d1a4b5ec5af",
+      "bytes": 4552,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "703cbec603769419f63bd797f3d9d312e451df76",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "examples/market_makers.jl",
+      "source_path": "examples/market_makers.jl",
+      "sha256": "4f638ddeaee75e70a37e5ecf39c060f81f65966eadf2e2396e50ac6d4e3b8f9b",
+      "bytes": 3176,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "d1bf2a34a121f13327092f2cb3fe05dbfc693913",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "examples/market_takers.jl",
+      "source_path": "examples/market_takers.jl",
+      "sha256": "8d0051859e86cb69a2a2ed08f357c108889dbd328382694849ecdc6629f08074",
+      "bytes": 3694,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "7c5fae3cb7c06d6a82bdba6e4a8d9bb6e6eca9cf",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "examples/noise_traders.jl",
+      "source_path": "examples/noise_traders.jl",
+      "sha256": "135633eb93d036e70ec5c66be57eeae8cf753be57866837f4272f8fe85c068a6",
+      "bytes": 2886,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "c0ae4e6781cea5eaa0a07f9c3dcce21fe6e83518",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "experiments/configs/net_abm_params.jl",
+      "source_path": "experiments/configs/net_abm_params.jl",
+      "sha256": "d1e1d7ef83fd3496159e20b50c08684ede67697c3fbac7838d18cf96493c9691",
+      "bytes": 3039,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "4c02ca749566f979a8398389cd2deff27237ff5f",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "experiments/configs/simple_abm_params.jl",
+      "source_path": "experiments/configs/simple_abm_params.jl",
+      "sha256": "0f31ea4ec37d5b9b61ae9bf2273f85b9bf241456677fea36fd79dd11a65adc04",
+      "bytes": 3433,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "65a52153403cb44f1117cbf8788aca41e8b55891",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "experiments/generate_shifted_dataset.jl",
+      "source_path": "experiments/generate_shifted_dataset.jl",
+      "sha256": "308b5152c522c7f6ac68a2914b68b3d36fa8d6c31ffc25815fc0a8b47a07e91c",
+      "bytes": 22995,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "3ecd69c4deab60320403ee079d25745c10bfd701",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "experiments/run_net_abm.jl",
+      "source_path": "experiments/run_net_abm.jl",
+      "sha256": "7f0cec2d8a793e7369c4cbb03a41a967d83e7f0dda9c254f706d160b4a424b14",
+      "bytes": 4329,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "7d5c8a7aa9234818018487d00817051f2db85000",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "experiments/run_simple_abm.jl",
+      "source_path": "experiments/run_simple_abm.jl",
+      "sha256": "725ca18003967136c852deda17286ee9590a6a2841a287e122b68271185f6422",
+      "bytes": 6230,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "2b8cabf64bc53b94db57c7caecb7047bc8aa673b",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "scripts/atten_net_conversion.jl",
+      "source_path": "scripts/atten_net_conversion.jl",
+      "sha256": "b5e5987fdcb1c218973f8895cd0b4df75c2c96df510d3da30b249877c9a6bc65",
+      "bytes": 2091,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "b17b69ce133d0b463964ce87c8103e78eb2c2053",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "scripts/compute_features.jl",
+      "source_path": "scripts/compute_features.jl",
+      "sha256": "5ef3253e8c3a982896f378068230c5cef3644fbd2dc42f10ea6ee53bee34bed6",
+      "bytes": 7157,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "0f8d32fbf982b1d497be93399fc9c8cb0f14bfc8",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "scripts/generate_network.jl",
+      "source_path": "scripts/generate_network.jl",
+      "sha256": "4293ee9c827ba99a20bc27f30634df6f011c0756dbb398d620ac47aeab6eec84",
+      "bytes": 3154,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "89337f8cfc4baeb3ca6f65fb8510c808bd5b8736",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "scripts/lobster_conversion.jl",
+      "source_path": "scripts/lobster_conversion.jl",
+      "sha256": "fe71c68e72925d0feb2964b5c2d2657beb576b2fdde703b44a0eeb79c81b28a8",
+      "bytes": 2348,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "644190dc2423b145f1a628426bc31745dd2c5362",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "scripts/lobster_hdf5.jl",
+      "source_path": "scripts/lobster_hdf5.jl",
+      "sha256": "477b5dd246eec7507dc4eac379a10a8b3d1d763d3a29a44bbae0b48569cfb777",
+      "bytes": 2201,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "0fa926d39f00e691d22e0793d6c040c00017c7c1",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "scripts/s5_conversion.jl",
+      "source_path": "scripts/s5_conversion.jl",
+      "sha256": "270bf13cc372308b77086b7fd8c0a0cfd0a686d66b450ebb06701804b242d6cb",
+      "bytes": 13440,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "3e7cd27d188f735d700f2606e772587d70a2c61e",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "scripts/update_dataset_summary.py",
+      "source_path": "scripts/update_dataset_summary.py",
+      "sha256": "66fc574c7aa74b6c09d629428c4b467aefc14cd7082a329de7852e8566e9baaf",
+      "bytes": 25751,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "da940aab29799430d9143290edb71ce21b39eaf7",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/agents.jl",
+      "source_path": "src/agents.jl",
+      "sha256": "7ada7ae6f6d7d29b57471fe15a0586189829c0da98a0c55d6cda32ca4a9ab9c2",
+      "bytes": 1560,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "b3212856c3f4632242ef4d1e44381d821f500061",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/agents/budget.jl",
+      "source_path": "src/agents/budget.jl",
+      "sha256": "7122da11bd2cd12f9f025e3558ff57baa5affe8ffd24ea89ccad9e2aceab7691",
+      "bytes": 3743,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "c1282d5463ca7c8f9ae9e974bf5f4c5f2bc1e918",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/agents/chartist.jl",
+      "source_path": "src/agents/chartist.jl",
+      "sha256": "2ba90bf405f8953aad19c1ea776bff33e7af8eedaa16a50d49bfc8b215a9e7fd",
+      "bytes": 6013,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "f23b662f09200082f83fd6669ce4ca822bd8878c",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/agents/fundamentalist.jl",
+      "source_path": "src/agents/fundamentalist.jl",
+      "sha256": "adf6f23e29cfa539aa33ac2fd26b207f6f289cf4ae16e5c666cc7a2158fd4708",
+      "bytes": 5257,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "fa3b5d7eda1dc13671b1e18f24f7d3a816378fbc",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/agents/market_maker.jl",
+      "source_path": "src/agents/market_maker.jl",
+      "sha256": "439d9ec5bbda25fb404e5226876777c3bb5c8199ffba4dd7144028cf3b57008d",
+      "bytes": 2988,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "ebf9d9f2051ad51afe41572459c09e22db5397f4",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/agents/market_taker.jl",
+      "source_path": "src/agents/market_taker.jl",
+      "sha256": "cec3f693123a46e2f1bf6a0fa8d73bbb447580035a5a54751a6dab150e955177",
+      "bytes": 3625,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "201aa85e978b48fba280dc65f452322377a9dfa2",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/agents/net_trader.jl",
+      "source_path": "src/agents/net_trader.jl",
+      "sha256": "1049e447928f5c6ae95d55e89fb36b27281a806654adcb10f9a282b4bf1e7e8d",
+      "bytes": 6100,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "294757aa4327aa981aeca3b8f86e6519bc1f7b0d",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/agents/noise_trader.jl",
+      "source_path": "src/agents/noise_trader.jl",
+      "sha256": "ca07919a9e99bc6c8b903b3c22b19c0f837ce1f65eaca0d24fd9ed4441ef6ff7",
+      "bytes": 4400,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "194f6a557199be8025ad7a45dfada2a5f2aefc50",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/books.jl",
+      "source_path": "src/books.jl",
+      "sha256": "440f822b5207ebb3e6cacf7a3d23f6133ce931c8499f1489b8177887a212b079",
+      "bytes": 822,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "305e0edf17a182a9d5b85f0badcc5f13eb077203",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/changing_order.jl",
+      "source_path": "src/changing_order.jl",
+      "sha256": "967c511bd3e86783abda6bce25d1e306790202f1305b392b9134e34ed046ea23",
+      "bytes": 4486,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "269484212dd711240df5922457bad2a45b8cfa3b",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/handling_order.jl",
+      "source_path": "src/handling_order.jl",
+      "sha256": "90e70ca6c520a380ff067165c49ca20b1d93495570028c8c622cf031f2e6728d",
+      "bytes": 10324,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "61a61178f56888b451079c1bb68aed2dc5db8bd7",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/market_state.jl",
+      "source_path": "src/market_state.jl",
+      "sha256": "c5897f1ba34d0da7dc95a6dd8382fe4677eaeb266fdce50e6b318020e77f039c",
+      "bytes": 2234,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "9b21166c22fe2703f71c988dfff81af454c475d4",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/orders.jl",
+      "source_path": "src/orders.jl",
+      "sha256": "5aced59fe0c7f9c2f651e66f188d005a75f30b6c356f18bd95e1580458f87b70",
+      "bytes": 1720,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "f0a2133830c992519ae1e86db936280c1a666179",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/saving_data.jl",
+      "source_path": "src/saving_data.jl",
+      "sha256": "35e9f35e8a7ad3c992241e13f49738c1a4414e2d5fc3c7da41d52f1716ff2e6d",
+      "bytes": 5025,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "75899bb290f460b437d079ee1188511dd799f050",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/simulation.jl",
+      "source_path": "src/simulation.jl",
+      "sha256": "f9d3cf0ba164f13fadb39f681cebc61f2b8199a29d59564e116931c693851a3f",
+      "bytes": 2885,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "9f4da72272d9a2705e532f60c5a98846070f64de",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/stylized_facts.jl",
+      "source_path": "src/stylized_facts.jl",
+      "sha256": "8cb4811ecc2613d354a2e89572869b1992cbee5dbf24a5df8d52a890a242f88a",
+      "bytes": 3097,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "0eda708c154d6d7fd44a878f482c73683d32cac0",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "src/validation.jl",
+      "source_path": "src/validation.jl",
+      "sha256": "abdbdf1477a7fec3804f692b84d60e5a1bb30ffda15ed7a0a852ae7057365e65",
+      "bytes": 6474,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "cf0e14b1b37d38cb93c32a63b93d38602d1e2852",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "test/pilot_dataset_tests.jl",
+      "source_path": "test/pilot_dataset_tests.jl",
+      "sha256": "c0908fd7bc8a74f5d5095ab01fd98347aee800819354844e57d7675f889da718",
+      "bytes": 6941,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "cb408c83f92e1592ca4e39a9a296d77c8f3e7638",
+      "verification": "Exact committed upstream bytes"
+    },
+    {
+      "path": "test/runtests.jl",
+      "source_path": "test/runtests.jl",
+      "sha256": "4753297da327202ab605caf0b8b41781338a69cc080bbe7d20f72e68f8cba9cb",
+      "bytes": 6219,
+      "commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_sha1": "9d0dc5c8b6e38c8d3af80b362bd825124950650f",
+      "verification": "Exact committed upstream bytes"
+    }
+  ]
+}

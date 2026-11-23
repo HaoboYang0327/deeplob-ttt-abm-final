@@ -1,0 +1,135 @@
+{
+  "reference_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+  "reference_status": "Publication after reported run; historical execution commit unknown",
+  "inspected_head": "2120d85530e6feed98e506e87bff1d7302e7df47",
+  "files": [
+    {
+      "path": "src/config/defaults.py",
+      "byte_identical": true,
+      "changed_common_definitions": [],
+      "added_definitions": []
+    },
+    {
+      "path": "src/training/multi_signal_aux_label.py",
+      "byte_identical": true,
+      "changed_common_definitions": [],
+      "added_definitions": []
+    },
+    {
+      "path": "src/ttt/multi_signal_adapter.py",
+      "byte_identical": true,
+      "changed_common_definitions": [],
+      "added_definitions": []
+    },
+    {
+      "path": "src/ttt/shift_detection.py",
+      "byte_identical": true,
+      "changed_common_definitions": [],
+      "added_definitions": []
+    },
+    {
+      "path": "src/ttt/lr_gating.py",
+      "byte_identical": true,
+      "changed_common_definitions": [],
+      "added_definitions": []
+    },
+    {
+      "path": "scripts/infer_abm_multisignal_ttt.py",
+      "byte_identical": true,
+      "changed_common_definitions": [],
+      "added_definitions": []
+    },
+    {
+      "path": "src/data/preprocessing.py",
+      "byte_identical": false,
+      "changed_common_definitions": [],
+      "added_definitions": [
+        "_midprice_from_micro_meta_row",
+        "compute_depletion_hazard_horizon_label",
+        "compute_first_depletion_side_horizon_label",
+        "compute_future_ofi_sign_horizon_label",
+        "compute_move_occurrence_horizon_label",
+        "compute_move_sign_horizon_label",
+        "compute_spread_transition_horizon_label",
+        "compute_terminal_midprice_movement_horizon_label",
+        "compute_time_to_next_move_bucket_horizon_label"
+      ]
+    },
+    {
+      "path": "src/data/mars_dataset.py",
+      "byte_identical": false,
+      "changed_common_definitions": [
+        "MarsDataset.__init__",
+        "MarsDataset",
+        "_EpisodeRecord",
+        "MarsDataset._load_compatible_cache",
+        "MarsDataset._load_episode",
+        "MarsDataset._validate_args",
+        "MarsDataset.__getitem__"
+      ],
+      "added_definitions": [
+        "MarsDataset.get_episode_record",
+        "MarsDataset.get_future_slices",
+        "MarsDataset.get_main_label",
+        "MarsDataset.resolve_sample_ref"
+      ]
+    },
+    {
+      "path": "src/models/combined.py",
+      "byte_identical": false,
+      "changed_common_definitions": [],
+      "added_definitions": [
+        "DeepLobWithAdvancedHeads",
+        "DeepLobWithAdvancedHeads.__init__",
+        "DeepLobWithAdvancedHeads.encode",
+        "DeepLobWithAdvancedHeads.encode_delay",
+        "DeepLobWithAdvancedHeads.encode_fast",
+        "DeepLobWithAdvancedHeads.forward",
+        "DeepLobWithAdvancedHeads.forward_delay_heads",
+        "DeepLobWithAdvancedHeads.forward_fast_heads",
+        "DeepLobWithAdvancedHeads.forward_main"
+      ]
+    },
+    {
+      "path": "src/training/trainer.py",
+      "byte_identical": false,
+      "changed_common_definitions": [
+        "MultiSignalTrainer.__init__",
+        "MultiSignalTrainer._run_epoch",
+        "MultiSignalTrainer._save_checkpoint",
+        "MultiSignalTrainer.run",
+        "MultiSignalTrainer"
+      ],
+      "added_definitions": [
+        "_compute_batch_confusion",
+        "_compute_macro_f1_from_confusion",
+        "_is_distributed_ready"
+      ]
+    },
+    {
+      "path": "src/ttt/infer_multisignal.py",
+      "byte_identical": false,
+      "changed_common_definitions": [
+        "load_multisignal_model",
+        "_infer_checkpoint_metadata"
+      ],
+      "added_definitions": [
+        "_normalize_state_dict_keys"
+      ]
+    },
+    {
+      "path": "scripts/train_abm_multisignal.py",
+      "byte_identical": false,
+      "changed_common_definitions": [],
+      "added_definitions": []
+    },
+    {
+      "path": "scripts/abm_common.py",
+      "byte_identical": false,
+      "changed_common_definitions": [
+        "build_abm_loader"
+      ],
+      "added_definitions": []
+    }
+  ]
+}

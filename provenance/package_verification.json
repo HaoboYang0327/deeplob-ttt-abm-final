@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "package_tests": {
+    "passed": 87,
+    "skipped": 0,
+    "command": "ABM_SAMPLE_SPLIT_DIR=$PWD/data/results/test_r0 PYTHONDONTWRITEBYTECODE=1 uv run --no-project --python /home/haobo/Deeplob_ttt/venv/bin/python python -m pytest -q -p no:cacheprovider",
+    "environment": {
+      "python": "3.12.3",
+      "torch": "2.11.0+cu130",
+      "numpy": "2.4.4",
+      "pandas": "3.0.2",
+      "sklearn": "1.8.0",
+      "pyarrow": "23.0.1",
+      "scipy": "1.17.1"
+    },
+    "scope": "local lightweight compatibility tests; distinct from the recommended Roihu2.10 container"
+  },
+  "uv_lock_check": "uv lock --check --offline:45 packages,passed",
+  "shell_syntax": "5 Roihu shell scripts passed bash -n",
+  "gpu_submission_dry_run": {
+    "jobs": 19,
+    "training": 4,
+    "inference": 15,
+    "gpu_per_job": 1,
+    "pure_cpu_summary_not_submitted_on_gpu": true
+  },
+  "historical_raw_records": 643860,
+  "main_metric_reconstruction": {
+    "evaluations": 15,
+    "metrics": 30,
+    "exact_float_equal": 30,
+    "uses_fixed_data_and_saved_predictions": true,
+    "uses_model_or_weights": false
+  },
+  "historical_checkpoint_payloads_included": 0,
+  "unknown_historical_execution_commit": true
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "historical-abm1337-final/v1",
+  "created_utc": "2026-11-23T14:55:32.777843+00:00",
+  "primary_seed": 1337,
+  "primary_result_platform": "historical Puhti",
+  "result_selection": "Explicit user selection of historical seed_1337",
+  "dataset_file_count": 968,
+  "dataset_commit": "b547f508834860259e7ee29aced481da05e2a904",
+  "historical_output_files": 56,
+  "evaluations": 15,
+  "prediction_records": 643860,
+  "auxiliary_generators_included": 4,
+  "pretrained_checkpoints_included": 0,
+  "missing_historical_checkpoints": [
+    {
+      "training_run": "R0_baseline_vnext",
+      "expected_sha256": "53a5c1e10e5ace2f8a147fc9ce683234541a683205e135abf609075a5c7a3874",
+      "historical_path": "/scratch/project_2017700/deeplob_ttt_outputs/abm_multisignal_ttt_vnext_seed_sweep/seed_1337/R0_baseline_vnext/checkpoints/best_checkpoint.pt",
+      "included": false
+    },
+    {
+      "training_run": "R1_finetune_vnext",
+      "expected_sha256": "05bea39a733515400694f407e46d3657f7d0ee63457e4df6db5b045750dfb67e",
+      "historical_path": "/scratch/project_2017700/deeplob_ttt_outputs/abm_multisignal_ttt_vnext_seed_sweep/seed_1337/R1_finetune_vnext/checkpoints/best_checkpoint.pt",
+      "included": false
+    },
+    {
+      "training_run": "R2_finetune_vnext",
+      "expected_sha256": "a7ffbd2885308389bdf12d2725c217b22629513a12e37b97cf744acfac3ef2b6",
+      "historical_path": "/scratch/project_2017700/deeplob_ttt_outputs/abm_multisignal_ttt_vnext_seed_sweep/seed_1337/R2_finetune_vnext/checkpoints/best_checkpoint.pt",
+      "included": false
+    },
+    {
+      "training_run": "R3_finetune_vnext",
+      "expected_sha256": "edfa7e3c11e5f44679b24d123e52aa37d11a496534cfd5e96ba72068d799c2e1",
+      "historical_path": "/scratch/project_2017700/deeplob_ttt_outputs/abm_multisignal_ttt_vnext_seed_sweep/seed_1337/R3_finetune_vnext/checkpoints/best_checkpoint.pt",
+      "included": false
+    }
+  ],
+  "historical_execution_commit": null,
+  "historical_full_environment": null,
+  "roihu_reproduction_matches_historical": false,
+  "source_checkout_preserved": true
+}

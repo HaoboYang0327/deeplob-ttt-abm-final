@@ -1,0 +1,117 @@
+{
+  "schema_version": "historical-abm1337-availability/v1",
+  "checked_utc": "2026-11-23T14:43:46.010024+00:00",
+  "owner": "agent_2",
+  "status": "historical_outputs_recovered_checkpoints_not_archived_in_accessible_sources",
+  "source_repository": "git@github.com:HaoboYang0327/Deeplob_ttt.git",
+  "source_case": "outputs_abm_multisignal_seed_sweep/seed_1337",
+  "restored_outputs": {
+    "files": 56,
+    "bytes": 648155620,
+    "evaluations": 15,
+    "raw_prediction_files": 15,
+    "raw_prediction_records": 643860,
+    "auxiliary_generators": 4,
+    "training_summaries": 4,
+    "metrics": 15,
+    "statistics": 15,
+    "summary_files": 3,
+    "all_source_hashes_verified": true
+  },
+  "historical_checkpoints": [
+    {
+      "path": "R0_baseline_vnext/checkpoints/best_checkpoint.pt",
+      "historical_summary_sha256": "53a5c1e10e5ace2f8a147fc9ce683234541a683205e135abf609075a5c7a3874",
+      "historical_checkpoint_bytes": null,
+      "lfs_probe_oid": "53a5c1e10e5ace2f8a147fc9ce683234541a683205e135abf609075a5c7a3874",
+      "lfs_probe_requested_size": 0,
+      "lfs_probe_error": {
+        "code": 404,
+        "message": "Object does not exist on the server"
+      },
+      "historical_lfs_pointer_exists": false,
+      "recovered": false,
+      "substitute_model_used": false
+    },
+    {
+      "path": "R1_finetune_vnext/checkpoints/best_checkpoint.pt",
+      "historical_summary_sha256": "05bea39a733515400694f407e46d3657f7d0ee63457e4df6db5b045750dfb67e",
+      "historical_checkpoint_bytes": null,
+      "lfs_probe_oid": "05bea39a733515400694f407e46d3657f7d0ee63457e4df6db5b045750dfb67e",
+      "lfs_probe_requested_size": 0,
+      "lfs_probe_error": {
+        "code": 404,
+        "message": "Object does not exist on the server"
+      },
+      "historical_lfs_pointer_exists": false,
+      "recovered": false,
+      "substitute_model_used": false
+    },
+    {
+      "path": "R2_finetune_vnext/checkpoints/best_checkpoint.pt",
+      "historical_summary_sha256": "a7ffbd2885308389bdf12d2725c217b22629513a12e37b97cf744acfac3ef2b6",
+      "historical_checkpoint_bytes": null,
+      "lfs_probe_oid": "a7ffbd2885308389bdf12d2725c217b22629513a12e37b97cf744acfac3ef2b6",
+      "lfs_probe_requested_size": 0,
+      "lfs_probe_error": {
+        "code": 404,
+        "message": "Object does not exist on the server"
+      },
+      "historical_lfs_pointer_exists": false,
+      "recovered": false,
+      "substitute_model_used": false
+    },
+    {
+      "path": "R3_finetune_vnext/checkpoints/best_checkpoint.pt",
+      "historical_summary_sha256": "edfa7e3c11e5f44679b24d123e52aa37d11a496534cfd5e96ba72068d799c2e1",
+      "historical_checkpoint_bytes": null,
+      "lfs_probe_oid": "edfa7e3c11e5f44679b24d123e52aa37d11a496534cfd5e96ba72068d799c2e1",
+      "lfs_probe_requested_size": 0,
+      "lfs_probe_error": {
+        "code": 404,
+        "message": "Object does not exist on the server"
+      },
+      "historical_lfs_pointer_exists": false,
+      "recovered": false,
+      "substitute_model_used": false
+    }
+  ],
+  "historical_model_inference_can_be_replayed_from_restored_bundle": false,
+  "historical_training_logs": {
+    "recovered": false,
+    "status": "Not archived among the selected 56 files or found in the inspected sources",
+    "lfs_oid": null,
+    "bytes": null
+  },
+  "historical_executed_source_commit": null,
+  "historical_full_runtime_environment": null,
+  "source_reference": {
+    "commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+    "files": 37,
+    "status": "Post-run publication snapshot, not proof of executed source commit",
+    "exact_python_torch_cuda_cudnn_versions_captured": false
+  },
+  "model_search_evidence": {
+    "reachable_git_objects_scanned": 2216,
+    "weight_paths_in_reachable_git_history": 0,
+    "local_model_files_hashed": 22,
+    "matching_historical_model_hashes": 0,
+    "github_releases": 0,
+    "known_roihu_original_paths_readable": false,
+    "lfs_checkpoint_query_errors": [
+      404,
+      404,
+      404,
+      404
+    ],
+    "size_control": "Known-existing raw OID queried with size0 returns422 size mismatch; checkpoint OIDs return404 does-not-exist, so they are distinct from an existing-object size error."
+  },
+  "limits": [
+    "The missing-weight finding is scoped to the inspected Git/LFS endpoint, local project/backup locations and exact Roihu paths. Unavailable external CSC backups were not exhaustively searched.",
+    "Checkpoint hashes come from historical train_summary, not a historical LFS pointer. Their original file sizes are unknown.",
+    "Raw predictions have no main gold labels; integrity audit verifies original hashes, record counts and prediction histograms but does not independently reconstruct Accuracy/MacroF1.",
+    "Fresh training using the source and archived dataset is possible but cannot be claimed to reproduce the unavailable historical checkpoint or exact historical metrics."
+  ],
+  "new_roihu_artifacts_included_as_historical": false,
+  "credentials_retained": false
+}

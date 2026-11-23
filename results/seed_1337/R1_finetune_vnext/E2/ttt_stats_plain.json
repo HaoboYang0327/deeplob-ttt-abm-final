@@ -1,0 +1,9 @@
+{
+  "n_samples": 33158,
+  "prediction_counts": {
+    "0": 14223,
+    "1": 5719,
+    "2": 13216
+  },
+  "n_sequence_resets": 0
+}

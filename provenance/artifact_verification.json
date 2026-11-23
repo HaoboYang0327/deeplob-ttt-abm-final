@@ -1,0 +1,242 @@
+{
+  "schema_version": "historical-final-package-artifact-audit/v1",
+  "owner": "agent_2",
+  "started_utc": "2026-11-23T15:02:47.906067+00:00",
+  "finished_utc": "2026-11-23T15:03:40.347652+00:00",
+  "package_root": "/home/haobo/deeplob-ttt-abm-final",
+  "status": "artifact_payload_passed_release_manifest_refresh_pending",
+  "checks": {
+    "sha256sums": {
+      "listed_files": 1185,
+      "matching_files": 1185,
+      "mismatches": [],
+      "manifest_sha256_before": "8094b8470ca9687b53225de4cf8108bf2e8eef3a17f865b9d337c482285bc72d",
+      "manifest_sha256_after": "8094b8470ca9687b53225de4cf8108bf2e8eef3a17f865b9d337c482285bc72d",
+      "manifest_stable_during_audit": true
+    },
+    "dataset": {
+      "files": 968,
+      "bytes": 99263006,
+      "source_commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "git_blob_identities_verified": 968,
+      "inventory_exact": true,
+      "copied_provenance_matches_external": true
+    },
+    "vendor": {
+      "manifest_entries": 39,
+      "upstream_git_blob_identities_verified": 38,
+      "source_commit": "b547f508834860259e7ee29aced481da05e2a904",
+      "license": "MIT; original LICENSE preserved",
+      "license_included": true,
+      "inventory_exact": true,
+      "generator_not_executed": true,
+      "historical_execution_commit": null,
+      "byte_identical_regeneration_claim": false,
+      "physical_files": 40
+    },
+    "results": {
+      "original_files_verified": 56,
+      "original_bytes_verified": 648155620,
+      "stored_bytes": 75147094,
+      "gzip_files_decompressed_verified": 15,
+      "lfs_pointer_payloads_verified": 50,
+      "ordinary_git_payloads_verified": 6,
+      "raw_prediction_records": 643860,
+      "exact_inventory": true,
+      "copied_recovery_manifest_matches_external": true,
+      "raw_original_details": [
+        {
+          "path": "results/seed_1337/R0_zeroshot_vnext/r1/E0/ttt_results_plain.json.gz",
+          "original_sha256": "df9c5d986813e03954253dede9f0a9257a3472fe2d96bb62e7952ef446cf06b1",
+          "original_bytes": 32060073,
+          "records": 33158
+        },
+        {
+          "path": "results/seed_1337/R0_zeroshot_vnext/r2/E0/ttt_results_plain.json.gz",
+          "original_sha256": "4a7d18deb0423ca06b1ce203daa6e9ce139d010febc248b42c94f0d4fa1b7378",
+          "original_bytes": 26128026,
+          "records": 26982
+        },
+        {
+          "path": "results/seed_1337/R0_zeroshot_vnext/r3/E0/ttt_results_plain.json.gz",
+          "original_sha256": "440b0fba0dc976995a8df56568358306557919e9603c70a4f64bbc94f18fe121",
+          "original_bytes": 66365009,
+          "records": 68632
+        },
+        {
+          "path": "results/seed_1337/R1_finetune_vnext/E2/ttt_results_plain.json.gz",
+          "original_sha256": "3648a5353d1ad58d12ca8600a6d6c6e040bb21c8ab6e155b6716464b66e01507",
+          "original_bytes": 32100722,
+          "records": 33158
+        },
+        {
+          "path": "results/seed_1337/R1_ttt_vnext/S1_BN/ttt_results_ttt.json.gz",
+          "original_sha256": "45db10df26110288521234b90af04f9733eed9a94c365ceb19646cc33221f500",
+          "original_bytes": 34299150,
+          "records": 33158
+        },
+        {
+          "path": "results/seed_1337/R1_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json.gz",
+          "original_sha256": "277d28fa9059e93c1bce50b2217e9115f040e825a2b52ceca329d3d20cf5428a",
+          "original_bytes": 34268385,
+          "records": 33158
+        },
+        {
+          "path": "results/seed_1337/R1_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json.gz",
+          "original_sha256": "def27c8a3a1bffc010ab4b7a7cd4a7bb1f5dcb1a6ecff4f04020b30e26337211",
+          "original_bytes": 34254070,
+          "records": 33158
+        },
+        {
+          "path": "results/seed_1337/R2_finetune_vnext/E3/ttt_results_plain.json.gz",
+          "original_sha256": "8994413226f0facfb34566b6484d9fd7dd13ba4b8d11beeb2c720191666b1938",
+          "original_bytes": 26145010,
+          "records": 26982
+        },
+        {
+          "path": "results/seed_1337/R2_ttt_vnext/S1_BN/ttt_results_ttt.json.gz",
+          "original_sha256": "5ef008b8437846058af885c2bea133aabe0457b36632dd0e13d756d4735a0624",
+          "original_bytes": 27849498,
+          "records": 26982
+        },
+        {
+          "path": "results/seed_1337/R2_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json.gz",
+          "original_sha256": "07ac48fa824929d0db5a2f2c1402ccd18809041ad6e1ded2f5945c8cab28e6d9",
+          "original_bytes": 27838526,
+          "records": 26982
+        },
+        {
+          "path": "results/seed_1337/R2_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json.gz",
+          "original_sha256": "61cd155bae56876ce971fd747c781aff5ba1bb7bad831180a5ea88a0415112ab",
+          "original_bytes": 27815942,
+          "records": 26982
+        },
+        {
+          "path": "results/seed_1337/R3_finetune_vnext/E4/ttt_results_plain.json.gz",
+          "original_sha256": "b188aa3823c39085b5a205772363c2f1d1bb2d989404bbb1943140a7b8852328",
+          "original_bytes": 66498995,
+          "records": 68632
+        },
+        {
+          "path": "results/seed_1337/R3_ttt_vnext/S1_BN/ttt_results_ttt.json.gz",
+          "original_sha256": "acd6175633cc484f714a8fe5d1ec322edce250bda2240512a062940976629279",
+          "original_bytes": 70782241,
+          "records": 68632
+        },
+        {
+          "path": "results/seed_1337/R3_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json.gz",
+          "original_sha256": "541989e8dbb66361a9db91d45562fb8b7c44b0fabe6b964fa9177aab94bc5697",
+          "original_bytes": 70797682,
+          "records": 68632
+        },
+        {
+          "path": "results/seed_1337/R3_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json.gz",
+          "original_sha256": "e87152d40e67feaa94c6581ef42382d93cf7d164f6ad90dfa163426f5793bc83",
+          "original_bytes": 70821097,
+          "records": 68632
+        }
+      ]
+    },
+    "reference_json": {
+      "manifest_entries": 35,
+      "original_lfs_pointer_matches": 35,
+      "inventory_exact": true,
+      "publication_snapshot": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "ordinary_git_summary_extras_verified": [
+        {
+          "path": "summary/abm_results.csv",
+          "bytes": 9483,
+          "sha256": "ffadeee606d5cd383acbcbf7392d95bc1688253cee4eb99f25329e5e3e4c9fc9",
+          "verification": "Exact original ordinary Git blob at publication snapshot; also equals independently recovered result bytes"
+        },
+        {
+          "path": "summary/abm_results.md",
+          "bytes": 4305,
+          "sha256": "4c4ef2f789f5ced673ddb80002582f60be25f69380cff7a426ca5d8d1e03ddb5",
+          "verification": "Exact original ordinary Git blob at publication snapshot; also equals independently recovered result bytes"
+        }
+      ]
+    },
+    "source_exports": {
+      "manifest_entries": 53,
+      "emitted_sha256_verified": 53,
+      "original_git_sha256_verified": 53,
+      "initializers_verified": 7,
+      "historical_execution_commit": null,
+      "historical_commit_not_claimed": true
+    },
+    "seed_identity": {
+      "training_summary_seeds": {
+        "R0_baseline_vnext": 1337,
+        "R1_finetune_vnext": 1337,
+        "R2_finetune_vnext": 1337,
+        "R3_finetune_vnext": 1337
+      },
+      "seed_directories": [
+        "reference/seed_1337",
+        "results/seed_1337"
+      ],
+      "only_seed1337": true
+    },
+    "missing_checkpoints": {
+      "missing_count": 4,
+      "metadata_matches_actual_archived_summaries": true,
+      "expected": [
+        {
+          "training_run": "R0_baseline_vnext",
+          "expected_sha256": "53a5c1e10e5ace2f8a147fc9ce683234541a683205e135abf609075a5c7a3874",
+          "included": false
+        },
+        {
+          "training_run": "R1_finetune_vnext",
+          "expected_sha256": "05bea39a733515400694f407e46d3657f7d0ee63457e4df6db5b045750dfb67e",
+          "included": false
+        },
+        {
+          "training_run": "R2_finetune_vnext",
+          "expected_sha256": "a7ffbd2885308389bdf12d2725c217b22629513a12e37b97cf744acfac3ef2b6",
+          "included": false
+        },
+        {
+          "training_run": "R3_finetune_vnext",
+          "expected_sha256": "edfa7e3c11e5f44679b24d123e52aa37d11a496534cfd5e96ba72068d799c2e1",
+          "included": false
+        }
+      ],
+      "weight_like_files_in_release_payload": [],
+      "aux_generator_files": 4,
+      "original_weight_sizes_known": false
+    },
+    "hydration": {
+      "nontransient_payload_files_scanned": 1187,
+      "unhydrated_lfs_pointers": []
+    },
+    "release_inventory": {
+      "nontransient_files": 1187,
+      "unlisted_files": [
+        "scripts/verify_historical_metrics.py"
+      ],
+      "listed_missing_files": [],
+      "transient_exclusions": [
+        ".git",
+        ".pytest_cache",
+        ".venv",
+        "__pycache__",
+        "test_artifacts",
+        "*.pyc",
+        "*.pyo"
+      ]
+    }
+  },
+  "issues": [],
+  "limits": [
+    "Read-only artifact audit; no model loading, training, inference, results alteration, commit or publication performed.",
+    "Historical execution commit, full software environment, four checkpoint objects and original checkpoint file sizes remain unavailable.",
+    "Parent was adding a separate label/metric reconstruction tool and supporting documentation during this snapshot; nontransient additions and checksum changes are reported, with final full-release checksum refresh owned by coordinator.",
+    "Accuracy/F1 scientific reconstruction is outside this artifact audit; gzip original bytes, JSON validity and record counts were checked."
+  ],
+  "audit_inventory_corrections": [
+    "Vendor manifest covers39 payload files; source_manifest.json is the40th physical file. A separate vendor SHA256SUMS is not a required manifest entry. All40 are covered by release SHA256SUMS.",
+    "Reference contains35 LFS JSON documents plus two original ordinary Git summary CSV/MD files and its verified_manifest. Both extra summaries independently match publication Git and recovered result bytes."
+  ]
+}

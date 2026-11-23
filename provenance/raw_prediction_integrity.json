@@ -1,0 +1,604 @@
+{
+  "schema_version": "abm-raw-output-integrity/v1",
+  "verified_utc": "2026-11-23T14:40:52.313534+00:00",
+  "owner": "agent_2",
+  "run_root": "/home/haobo/Deeplob_ttt_historical_seed1337/results/seed_1337",
+  "status": "passed",
+  "passed": true,
+  "complete_matrix": true,
+  "seed": 1337,
+  "expected_evaluations": 15,
+  "evaluations": 15,
+  "prediction_records": 643860,
+  "metric_reconstruction_verified_evaluations": 0,
+  "policy": {
+    "checks": [
+      "complete_15_row_matrix_and_four_consistent_training_seeds",
+      "streamed_strict_JSON_array_parse",
+      "prediction_classes_are_integer_0_1_2",
+      "raw_records_equal_metrics_n_windows_equal_stats_n_samples",
+      "raw_prediction_counts_equal_stats",
+      "full_file_SHA256_and_bytes"
+    ],
+    "recognized_main_gold_fields": [
+      "y_true",
+      "y_main",
+      "gold_label",
+      "label_main"
+    ],
+    "metric_roundoff_absolute_and_relative_tolerance": 1e-12,
+    "metric_roundoff_is_not_experiment_acceptance_tolerance": true,
+    "macro_f1_definition": "Match inference sklearn macro F1 over the gold/prediction label union.",
+    "limit": "Current raw schema has no main gold labels. In their absence, Accuracy/Macro F1 are not independently reconstructable and are explicitly not verified by this audit.",
+    "purpose": "Saved-output integrity only; no model loading, inference, scientific acceptance or ranking."
+  },
+  "issues": [],
+  "training_summaries": [
+    {
+      "path": "R0_baseline_vnext/train_summary.json",
+      "bytes": 12198,
+      "sha256": "4df81dd3e014ac02bd8d667b0dea90a62a23273190a6789bcd2be6a8311504e0",
+      "seed": 1337
+    },
+    {
+      "path": "R1_finetune_vnext/train_summary.json",
+      "bytes": 12845,
+      "sha256": "e4142c4e74b8ebdfc42574fe5074d3290de98b4fa7c73e602b1bfee29f468fb3",
+      "seed": 1337
+    },
+    {
+      "path": "R2_finetune_vnext/train_summary.json",
+      "bytes": 12900,
+      "sha256": "02f42a5c402fd759c11a6b501c05fd08885d2be905864447c0450730d6a47087",
+      "seed": 1337
+    },
+    {
+      "path": "R3_finetune_vnext/train_summary.json",
+      "bytes": 12856,
+      "sha256": "cdd8b3e0000ea5669b86e1de3044b79acc6089a8ea6a95995e9dee9c3e7e55b8",
+      "seed": 1337
+    }
+  ],
+  "files": [
+    {
+      "path": "R0_zeroshot_vnext/r1/E0/ttt_results_plain.json",
+      "exists": true,
+      "records": 33158,
+      "prediction_counts": {
+        "0": 13932,
+        "1": 7450,
+        "2": 11776
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 32060073,
+      "sha256": "df9c5d986813e03954253dede9f0a9257a3472fe2d96bb62e7952ef446cf06b1",
+      "n_windows": 33158,
+      "stats_n_samples": 33158,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r1",
+      "experiment_id": "E0",
+      "metrics_file": {
+        "path": "R0_zeroshot_vnext/r1/E0/metrics.json",
+        "bytes": 2053,
+        "sha256": "628e28a59f5ca052acf5f0107481e8a3bbe203a2d9a5066c2b90fe9de78814d9"
+      },
+      "stats_file": {
+        "path": "R0_zeroshot_vnext/r1/E0/ttt_stats_plain.json",
+        "bytes": 126,
+        "sha256": "c23dd4416af15b857bf09a32e4f007fbc56020987808e4096881763145a328a9"
+      }
+    },
+    {
+      "path": "R1_ttt_vnext/S1_BN/ttt_results_ttt.json",
+      "exists": true,
+      "records": 33158,
+      "prediction_counts": {
+        "0": 18132,
+        "1": 6146,
+        "2": 8880
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 34299150,
+      "sha256": "45db10df26110288521234b90af04f9733eed9a94c365ceb19646cc33221f500",
+      "n_windows": 33158,
+      "stats_n_samples": 33158,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r1",
+      "experiment_id": "S1_BN",
+      "metrics_file": {
+        "path": "R1_ttt_vnext/S1_BN/metrics.json",
+        "bytes": 2041,
+        "sha256": "0ea4fa25edcbd08d58dab2c817455681d80e1d086030d953c2b86fc0efe0586f"
+      },
+      "stats_file": {
+        "path": "R1_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+        "bytes": 1443,
+        "sha256": "a7cee22e064a8d93d64ee3d35714e116c641ad1457be15766417b26200ee1204"
+      }
+    },
+    {
+      "path": "R1_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json",
+      "exists": true,
+      "records": 33158,
+      "prediction_counts": {
+        "0": 17021,
+        "1": 6576,
+        "2": 9561
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 34268385,
+      "sha256": "277d28fa9059e93c1bce50b2217e9115f040e825a2b52ceca329d3d20cf5428a",
+      "n_windows": 33158,
+      "stats_n_samples": 33158,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r1",
+      "experiment_id": "S2_BN_HEADS",
+      "metrics_file": {
+        "path": "R1_ttt_vnext/S2_BN_HEADS/metrics.json",
+        "bytes": 2061,
+        "sha256": "d2cc264bf2de6b825166e6276beb6c0fe60ec72509ac26ccd31645966da9e1d4"
+      },
+      "stats_file": {
+        "path": "R1_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+        "bytes": 1375,
+        "sha256": "d9903825b97852224bca5dcfbe33d179f8d9bdac59b223fca2f219aaf4fb549c"
+      }
+    },
+    {
+      "path": "R1_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json",
+      "exists": true,
+      "records": 33158,
+      "prediction_counts": {
+        "0": 18723,
+        "1": 5584,
+        "2": 8851
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 34254070,
+      "sha256": "def27c8a3a1bffc010ab4b7a7cd4a7bb1f5dcb1a6ecff4f04020b30e26337211",
+      "n_windows": 33158,
+      "stats_n_samples": 33158,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r1",
+      "experiment_id": "S3_BN_INC_HEADS",
+      "metrics_file": {
+        "path": "R1_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+        "bytes": 2083,
+        "sha256": "764567b7908cd306e8cda947a0b5256c92b8b2f1f2544f8695d85c605f4d36cd"
+      },
+      "stats_file": {
+        "path": "R1_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+        "bytes": 1382,
+        "sha256": "33a43306a039f72389af6fd9f66a2aaec435d5637133ae61c15ff1740850bb34"
+      }
+    },
+    {
+      "path": "R1_finetune_vnext/E2/ttt_results_plain.json",
+      "exists": true,
+      "records": 33158,
+      "prediction_counts": {
+        "0": 14223,
+        "1": 5719,
+        "2": 13216
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 32100722,
+      "sha256": "3648a5353d1ad58d12ca8600a6d6c6e040bb21c8ab6e155b6716464b66e01507",
+      "n_windows": 33158,
+      "stats_n_samples": 33158,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r1",
+      "experiment_id": "E2",
+      "metrics_file": {
+        "path": "R1_finetune_vnext/E2/metrics.json",
+        "bytes": 2046,
+        "sha256": "304e20a3ea94b5dc7be72ce71b66a557f87ad9107dae5ef87317624780d5919b"
+      },
+      "stats_file": {
+        "path": "R1_finetune_vnext/E2/ttt_stats_plain.json",
+        "bytes": 126,
+        "sha256": "c8c1af0bf252b1d6986095ce06b8188f5fadf6bac2b4c5ec32753f810abe30f1"
+      }
+    },
+    {
+      "path": "R0_zeroshot_vnext/r2/E0/ttt_results_plain.json",
+      "exists": true,
+      "records": 26982,
+      "prediction_counts": {
+        "0": 3867,
+        "1": 21244,
+        "2": 1871
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 26128026,
+      "sha256": "4a7d18deb0423ca06b1ce203daa6e9ce139d010febc248b42c94f0d4fa1b7378",
+      "n_windows": 26982,
+      "stats_n_samples": 26982,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r2",
+      "experiment_id": "E0",
+      "metrics_file": {
+        "path": "R0_zeroshot_vnext/r2/E0/metrics.json",
+        "bytes": 2053,
+        "sha256": "f6e1950ef65bc5260971be3b293503655a2b1c102b635ba0d3736075ba0dbfcb"
+      },
+      "stats_file": {
+        "path": "R0_zeroshot_vnext/r2/E0/ttt_stats_plain.json",
+        "bytes": 125,
+        "sha256": "44ccfe858c3febd99aec1c830ce42383e4bed59801d7a4f54bd06e6f44b90acf"
+      }
+    },
+    {
+      "path": "R2_ttt_vnext/S1_BN/ttt_results_ttt.json",
+      "exists": true,
+      "records": 26982,
+      "prediction_counts": {
+        "0": 8583,
+        "1": 11995,
+        "2": 6404
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 27849498,
+      "sha256": "5ef008b8437846058af885c2bea133aabe0457b36632dd0e13d756d4735a0624",
+      "n_windows": 26982,
+      "stats_n_samples": 26982,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r2",
+      "experiment_id": "S1_BN",
+      "metrics_file": {
+        "path": "R2_ttt_vnext/S1_BN/metrics.json",
+        "bytes": 2038,
+        "sha256": "1ac7fe0769f1703c64e6bee3988aea3315e8e9c9395f245e6b757934c7438103"
+      },
+      "stats_file": {
+        "path": "R2_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+        "bytes": 1364,
+        "sha256": "3af4abf31ef33f56a8113ffdc3d06a79d9d9edbdbf4e5c77fbba19b826a27945"
+      }
+    },
+    {
+      "path": "R2_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json",
+      "exists": true,
+      "records": 26982,
+      "prediction_counts": {
+        "0": 9613,
+        "1": 11740,
+        "2": 5629
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 27838526,
+      "sha256": "07ac48fa824929d0db5a2f2c1402ccd18809041ad6e1ded2f5945c8cab28e6d9",
+      "n_windows": 26982,
+      "stats_n_samples": 26982,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r2",
+      "experiment_id": "S2_BN_HEADS",
+      "metrics_file": {
+        "path": "R2_ttt_vnext/S2_BN_HEADS/metrics.json",
+        "bytes": 2054,
+        "sha256": "6b517045d2080a6b97bc10da7b35e9d71a644b8faeeb9a6fbb0e0c57cafa96a8"
+      },
+      "stats_file": {
+        "path": "R2_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+        "bytes": 1365,
+        "sha256": "d81ff23c3c6c32ff0fce2130aa3a76e39632dc5cfc4fbdc129f3315a0083ff0c"
+      }
+    },
+    {
+      "path": "R2_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json",
+      "exists": true,
+      "records": 26982,
+      "prediction_counts": {
+        "0": 6838,
+        "1": 16761,
+        "2": 3383
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 27815942,
+      "sha256": "61cd155bae56876ce971fd747c781aff5ba1bb7bad831180a5ea88a0415112ab",
+      "n_windows": 26982,
+      "stats_n_samples": 26982,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r2",
+      "experiment_id": "S3_BN_INC_HEADS",
+      "metrics_file": {
+        "path": "R2_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+        "bytes": 2083,
+        "sha256": "56c2358e28989190055b65c6ce636401105ff142fd8dc1f674138d7795e5cc28"
+      },
+      "stats_file": {
+        "path": "R2_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+        "bytes": 1445,
+        "sha256": "6d65665a23335d954faf2764ab996dee87f682b408a27d026b7805a60403364c"
+      }
+    },
+    {
+      "path": "R2_finetune_vnext/E3/ttt_results_plain.json",
+      "exists": true,
+      "records": 26982,
+      "prediction_counts": {
+        "0": 10914,
+        "1": 6061,
+        "2": 10007
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 26145010,
+      "sha256": "8994413226f0facfb34566b6484d9fd7dd13ba4b8d11beeb2c720191666b1938",
+      "n_windows": 26982,
+      "stats_n_samples": 26982,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r2",
+      "experiment_id": "E3",
+      "metrics_file": {
+        "path": "R2_finetune_vnext/E3/metrics.json",
+        "bytes": 2043,
+        "sha256": "324147a87b46e0e9e8e446dc34d530c35f10842837600184292078447fdf29e6"
+      },
+      "stats_file": {
+        "path": "R2_finetune_vnext/E3/ttt_stats_plain.json",
+        "bytes": 126,
+        "sha256": "c3b11d3f7477a0f04afe33ca6636cf2c47e0157cc7aba63487b08426da6d3cb5"
+      }
+    },
+    {
+      "path": "R0_zeroshot_vnext/r3/E0/ttt_results_plain.json",
+      "exists": true,
+      "records": 68632,
+      "prediction_counts": {
+        "0": 18926,
+        "1": 40299,
+        "2": 9407
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 66365009,
+      "sha256": "440b0fba0dc976995a8df56568358306557919e9603c70a4f64bbc94f18fe121",
+      "n_windows": 68632,
+      "stats_n_samples": 68632,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r3",
+      "experiment_id": "E0",
+      "metrics_file": {
+        "path": "R0_zeroshot_vnext/r3/E0/metrics.json",
+        "bytes": 2052,
+        "sha256": "fd8a6d4846d48aee8c372380b3362db4533fc568548cffd6551ee171397df18e"
+      },
+      "stats_file": {
+        "path": "R0_zeroshot_vnext/r3/E0/ttt_stats_plain.json",
+        "bytes": 126,
+        "sha256": "54cfc561e39967b3e302a559ac3fc82fb3f4460cb439c2a91e9d5d78212a48f9"
+      }
+    },
+    {
+      "path": "R3_ttt_vnext/S1_BN/ttt_results_ttt.json",
+      "exists": true,
+      "records": 68632,
+      "prediction_counts": {
+        "0": 46658,
+        "1": 6425,
+        "2": 15549
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 70782241,
+      "sha256": "acd6175633cc484f714a8fe5d1ec322edce250bda2240512a062940976629279",
+      "n_windows": 68632,
+      "stats_n_samples": 68632,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r3",
+      "experiment_id": "S1_BN",
+      "metrics_file": {
+        "path": "R3_ttt_vnext/S1_BN/metrics.json",
+        "bytes": 2037,
+        "sha256": "f6f23fa38467ef1d85e562adfbbf46bfa77ef85acaa85dfeab1b13b874c37986"
+      },
+      "stats_file": {
+        "path": "R3_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+        "bytes": 1369,
+        "sha256": "326d26dd852db2e666412798bcdf22962b215b5649ec213d19eb737fafa13fba"
+      }
+    },
+    {
+      "path": "R3_ttt_vnext/S2_BN_HEADS/ttt_results_ttt.json",
+      "exists": true,
+      "records": 68632,
+      "prediction_counts": {
+        "0": 47408,
+        "1": 6517,
+        "2": 14707
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 70797682,
+      "sha256": "541989e8dbb66361a9db91d45562fb8b7c44b0fabe6b964fa9177aab94bc5697",
+      "n_windows": 68632,
+      "stats_n_samples": 68632,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r3",
+      "experiment_id": "S2_BN_HEADS",
+      "metrics_file": {
+        "path": "R3_ttt_vnext/S2_BN_HEADS/metrics.json",
+        "bytes": 2062,
+        "sha256": "aae0b4449bfed3046ec6810c826bfb0445a89f618966e2d36ffa5e5e120818a1"
+      },
+      "stats_file": {
+        "path": "R3_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+        "bytes": 1373,
+        "sha256": "33efff972da3740c3e34113873a9d4129846d154bf54ff10e97436d2f928fc6c"
+      }
+    },
+    {
+      "path": "R3_ttt_vnext/S3_BN_INC_HEADS/ttt_results_ttt.json",
+      "exists": true,
+      "records": 68632,
+      "prediction_counts": {
+        "0": 23874,
+        "1": 7038,
+        "2": 37720
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 70821097,
+      "sha256": "e87152d40e67feaa94c6581ef42382d93cf7d164f6ad90dfa163426f5793bc83",
+      "n_windows": 68632,
+      "stats_n_samples": 68632,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r3",
+      "experiment_id": "S3_BN_INC_HEADS",
+      "metrics_file": {
+        "path": "R3_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+        "bytes": 2085,
+        "sha256": "56c7f61c51f3884ec22985b35f5a5064861d7316c5a03cd250a718dd3042018e"
+      },
+      "stats_file": {
+        "path": "R3_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+        "bytes": 1443,
+        "sha256": "0eb43dbdde65e348c919101badd6e54f7cc34a9d25b71b8ebc39457c6284fc55"
+      }
+    },
+    {
+      "path": "R3_finetune_vnext/E4/ttt_results_plain.json",
+      "exists": true,
+      "records": 68632,
+      "prediction_counts": {
+        "0": 30514,
+        "1": 9564,
+        "2": 28554
+      },
+      "json_valid": true,
+      "gold_labels_present_records": 0,
+      "gold_fields_seen": [],
+      "metric_reconstruction": {
+        "status": "unavailable_gold_labels_absent",
+        "verified": false
+      },
+      "issues": [],
+      "bytes": 66498995,
+      "sha256": "b188aa3823c39085b5a205772363c2f1d1bb2d989404bbb1943140a7b8852328",
+      "n_windows": 68632,
+      "stats_n_samples": 68632,
+      "issue_count": 0,
+      "passed": true,
+      "regime": "r3",
+      "experiment_id": "E4",
+      "metrics_file": {
+        "path": "R3_finetune_vnext/E4/metrics.json",
+        "bytes": 2045,
+        "sha256": "14518536769683cf770af901d41e71a9a275a7b3b2b272da4f614e3eb0a01b0b"
+      },
+      "stats_file": {
+        "path": "R3_finetune_vnext/E4/ttt_stats_plain.json",
+        "bytes": 126,
+        "sha256": "e25ff3ad6b26b7468ca8b922e7ac1ae30de344e4fac27e4c0fbde9efb7e8c7f3"
+      }
+    }
+  ]
+}

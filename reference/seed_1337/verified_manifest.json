@@ -1,0 +1,217 @@
+{
+  "source_repository": "git@github.com:HaoboYang0327/Deeplob_ttt.git",
+  "historical_execution_commit": null,
+  "verification": "Each recovered JSON matched the source repository LFS pointer SHA256 and size before copying; original historical paths preserved.",
+  "files": [
+    {
+      "path": "R0_baseline_vnext/train_summary.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R0_baseline_vnext/train_summary.json",
+      "sha256": "4df81dd3e014ac02bd8d667b0dea90a62a23273190a6789bcd2be6a8311504e0",
+      "bytes": 12198
+    },
+    {
+      "path": "R0_zeroshot_vnext/r1/E0/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R0_zeroshot_vnext/r1/E0/metrics.json",
+      "sha256": "628e28a59f5ca052acf5f0107481e8a3bbe203a2d9a5066c2b90fe9de78814d9",
+      "bytes": 2053
+    },
+    {
+      "path": "R0_zeroshot_vnext/r1/E0/ttt_stats_plain.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R0_zeroshot_vnext/r1/E0/ttt_stats_plain.json",
+      "sha256": "c23dd4416af15b857bf09a32e4f007fbc56020987808e4096881763145a328a9",
+      "bytes": 126
+    },
+    {
+      "path": "R0_zeroshot_vnext/r2/E0/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R0_zeroshot_vnext/r2/E0/metrics.json",
+      "sha256": "f6e1950ef65bc5260971be3b293503655a2b1c102b635ba0d3736075ba0dbfcb",
+      "bytes": 2053
+    },
+    {
+      "path": "R0_zeroshot_vnext/r2/E0/ttt_stats_plain.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R0_zeroshot_vnext/r2/E0/ttt_stats_plain.json",
+      "sha256": "44ccfe858c3febd99aec1c830ce42383e4bed59801d7a4f54bd06e6f44b90acf",
+      "bytes": 125
+    },
+    {
+      "path": "R0_zeroshot_vnext/r3/E0/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R0_zeroshot_vnext/r3/E0/metrics.json",
+      "sha256": "fd8a6d4846d48aee8c372380b3362db4533fc568548cffd6551ee171397df18e",
+      "bytes": 2052
+    },
+    {
+      "path": "R0_zeroshot_vnext/r3/E0/ttt_stats_plain.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R0_zeroshot_vnext/r3/E0/ttt_stats_plain.json",
+      "sha256": "54cfc561e39967b3e302a559ac3fc82fb3f4460cb439c2a91e9d5d78212a48f9",
+      "bytes": 126
+    },
+    {
+      "path": "R1_finetune_vnext/E2/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R1_finetune_vnext/E2/metrics.json",
+      "sha256": "304e20a3ea94b5dc7be72ce71b66a557f87ad9107dae5ef87317624780d5919b",
+      "bytes": 2046
+    },
+    {
+      "path": "R1_finetune_vnext/E2/ttt_stats_plain.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R1_finetune_vnext/E2/ttt_stats_plain.json",
+      "sha256": "c8c1af0bf252b1d6986095ce06b8188f5fadf6bac2b4c5ec32753f810abe30f1",
+      "bytes": 126
+    },
+    {
+      "path": "R1_finetune_vnext/train_summary.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R1_finetune_vnext/train_summary.json",
+      "sha256": "e4142c4e74b8ebdfc42574fe5074d3290de98b4fa7c73e602b1bfee29f468fb3",
+      "bytes": 12845
+    },
+    {
+      "path": "R1_ttt_vnext/S1_BN/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R1_ttt_vnext/S1_BN/metrics.json",
+      "sha256": "0ea4fa25edcbd08d58dab2c817455681d80e1d086030d953c2b86fc0efe0586f",
+      "bytes": 2041
+    },
+    {
+      "path": "R1_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R1_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "sha256": "a7cee22e064a8d93d64ee3d35714e116c641ad1457be15766417b26200ee1204",
+      "bytes": 1443
+    },
+    {
+      "path": "R1_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R1_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "sha256": "d2cc264bf2de6b825166e6276beb6c0fe60ec72509ac26ccd31645966da9e1d4",
+      "bytes": 2061
+    },
+    {
+      "path": "R1_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R1_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "sha256": "d9903825b97852224bca5dcfbe33d179f8d9bdac59b223fca2f219aaf4fb549c",
+      "bytes": 1375
+    },
+    {
+      "path": "R1_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R1_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "sha256": "764567b7908cd306e8cda947a0b5256c92b8b2f1f2544f8695d85c605f4d36cd",
+      "bytes": 2083
+    },
+    {
+      "path": "R1_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R1_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "sha256": "33a43306a039f72389af6fd9f66a2aaec435d5637133ae61c15ff1740850bb34",
+      "bytes": 1382
+    },
+    {
+      "path": "R2_finetune_vnext/E3/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R2_finetune_vnext/E3/metrics.json",
+      "sha256": "324147a87b46e0e9e8e446dc34d530c35f10842837600184292078447fdf29e6",
+      "bytes": 2043
+    },
+    {
+      "path": "R2_finetune_vnext/E3/ttt_stats_plain.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R2_finetune_vnext/E3/ttt_stats_plain.json",
+      "sha256": "c3b11d3f7477a0f04afe33ca6636cf2c47e0157cc7aba63487b08426da6d3cb5",
+      "bytes": 126
+    },
+    {
+      "path": "R2_finetune_vnext/train_summary.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R2_finetune_vnext/train_summary.json",
+      "sha256": "02f42a5c402fd759c11a6b501c05fd08885d2be905864447c0450730d6a47087",
+      "bytes": 12900
+    },
+    {
+      "path": "R2_ttt_vnext/S1_BN/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R2_ttt_vnext/S1_BN/metrics.json",
+      "sha256": "1ac7fe0769f1703c64e6bee3988aea3315e8e9c9395f245e6b757934c7438103",
+      "bytes": 2038
+    },
+    {
+      "path": "R2_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R2_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "sha256": "3af4abf31ef33f56a8113ffdc3d06a79d9d9edbdbf4e5c77fbba19b826a27945",
+      "bytes": 1364
+    },
+    {
+      "path": "R2_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R2_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "sha256": "6b517045d2080a6b97bc10da7b35e9d71a644b8faeeb9a6fbb0e0c57cafa96a8",
+      "bytes": 2054
+    },
+    {
+      "path": "R2_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R2_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "sha256": "d81ff23c3c6c32ff0fce2130aa3a76e39632dc5cfc4fbdc129f3315a0083ff0c",
+      "bytes": 1365
+    },
+    {
+      "path": "R2_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R2_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "sha256": "56c2358e28989190055b65c6ce636401105ff142fd8dc1f674138d7795e5cc28",
+      "bytes": 2083
+    },
+    {
+      "path": "R2_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R2_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "sha256": "6d65665a23335d954faf2764ab996dee87f682b408a27d026b7805a60403364c",
+      "bytes": 1445
+    },
+    {
+      "path": "R3_finetune_vnext/E4/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R3_finetune_vnext/E4/metrics.json",
+      "sha256": "14518536769683cf770af901d41e71a9a275a7b3b2b272da4f614e3eb0a01b0b",
+      "bytes": 2045
+    },
+    {
+      "path": "R3_finetune_vnext/E4/ttt_stats_plain.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R3_finetune_vnext/E4/ttt_stats_plain.json",
+      "sha256": "e25ff3ad6b26b7468ca8b922e7ac1ae30de344e4fac27e4c0fbde9efb7e8c7f3",
+      "bytes": 126
+    },
+    {
+      "path": "R3_finetune_vnext/train_summary.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R3_finetune_vnext/train_summary.json",
+      "sha256": "cdd8b3e0000ea5669b86e1de3044b79acc6089a8ea6a95995e9dee9c3e7e55b8",
+      "bytes": 12856
+    },
+    {
+      "path": "R3_ttt_vnext/S1_BN/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R3_ttt_vnext/S1_BN/metrics.json",
+      "sha256": "f6f23fa38467ef1d85e562adfbbf46bfa77ef85acaa85dfeab1b13b874c37986",
+      "bytes": 2037
+    },
+    {
+      "path": "R3_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R3_ttt_vnext/S1_BN/ttt_stats_ttt.json",
+      "sha256": "326d26dd852db2e666412798bcdf22962b215b5649ec213d19eb737fafa13fba",
+      "bytes": 1369
+    },
+    {
+      "path": "R3_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R3_ttt_vnext/S2_BN_HEADS/metrics.json",
+      "sha256": "aae0b4449bfed3046ec6810c826bfb0445a89f618966e2d36ffa5e5e120818a1",
+      "bytes": 2062
+    },
+    {
+      "path": "R3_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R3_ttt_vnext/S2_BN_HEADS/ttt_stats_ttt.json",
+      "sha256": "33efff972da3740c3e34113873a9d4129846d154bf54ff10e97436d2f928fc6c",
+      "bytes": 1373
+    },
+    {
+      "path": "R3_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R3_ttt_vnext/S3_BN_INC_HEADS/metrics.json",
+      "sha256": "56c7f61c51f3884ec22985b35f5a5064861d7316c5a03cd250a718dd3042018e",
+      "bytes": 2085
+    },
+    {
+      "path": "R3_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/R3_ttt_vnext/S3_BN_INC_HEADS/ttt_stats_ttt.json",
+      "sha256": "0eb43dbdde65e348c919101badd6e54f7cc34a9d25b71b8ebc39457c6284fc55",
+      "bytes": 1443
+    },
+    {
+      "path": "summary/abm_results.json",
+      "source_path": "outputs_abm_multisignal_seed_sweep/seed_1337/summary/abm_results.json",
+      "sha256": "7622063603b0e3ed728676a75d3b36ddda926802808ae4593b4529aae32d4407",
+      "bytes": 20733
+    }
+  ]
+}

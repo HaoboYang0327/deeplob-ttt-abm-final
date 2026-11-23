@@ -1,0 +1,15 @@
+{
+  "queried_utc": "2026-11-23T14:40:53.516470+00:00",
+  "purpose": "Positive control: confirm that a known existing LFS object can be located by exact OID even when its requested size is zero, as used for unknown-size historical checkpoint probes.",
+  "known_raw_oid": "df9c5d986813e03954253dede9f0a9257a3472fe2d96bb62e7952ef446cf06b1",
+  "known_actual_size": 32060073,
+  "query_size": 0,
+  "download_available": false,
+  "response_size": 0,
+  "error": {
+    "code": 422,
+    "message": "Object df9c5d986813e03954253dede9f0a9257a3472fe2d96bb62e7952ef446cf06b1 is not 0 bytes"
+  },
+  "credentials_retained": false,
+  "interpretation": "The known existing object is identified with HTTP-object error 422 (size mismatch), unlike the four historical checkpoint SHA queries which return object error 404 (does not exist). This distinguishes the unknown-size probe from an existing-object size error; it supports absence at this repository LFS endpoint, not a claim about all possible external backups."
+}

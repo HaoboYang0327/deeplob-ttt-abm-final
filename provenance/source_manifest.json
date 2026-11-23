@@ -1,0 +1,501 @@
+{
+  "publication_snapshot": "805270305b5d9f2663a48fab64b3d22c5345443e",
+  "historical_execution_commit": null,
+  "note": "The publication snapshot co-stores implementation and results; it is not proof of the historical execution commit.",
+  "modern_support_source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+  "files": [
+    {
+      "path": "scripts/abm_common.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "f9973346151961749ba7cbd8d1e46feda7a373d53163645666f9712ba3f6b1ec",
+      "emitted_sha256": "a2ae77ad194fc055a713b3321f383b1eab99906a2ca4060486586af89b4e115c",
+      "changes": [
+        "relocate archived Puhti default data/output paths to package-relative paths",
+        "replace obsolete Puhti default paths with package-relative data/output paths; frozen explicit arguments unchanged",
+        "replace obsolete Puhti default paths with package-relative data/output paths; frozen explicit arguments unchanged"
+      ]
+    },
+    {
+      "path": "scripts/train_abm_multisignal.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "14e26094328f2a9bc63a821c60c2aa307d9b3f5f6036bd3a6394a699fcd77f46",
+      "emitted_sha256": "667b16a5b7d7216f94b56224aea2eb42506a88c09a45f4f92c68201587e54f31",
+      "changes": [
+        "relocate archived Puhti default data/output paths to package-relative paths",
+        "replace obsolete Puhti default paths with package-relative data/output paths; frozen explicit arguments unchanged",
+        "expose legacy_vnext as the only CLI task bundle"
+      ]
+    },
+    {
+      "path": "scripts/infer_abm_multisignal_ttt.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "1861af91df0d1dac38bc61a697e9d11a92484aa15d8a714fc5e41860290b29b1",
+      "emitted_sha256": "1741717ce87983d1c3d92d4993e14826f5d8aa25df518cbc394ba40f8219cb08",
+      "changes": [
+        "resolve relative training-summary artifacts beside the summary; retain SHA validation",
+        "expose legacy_vnext as the only CLI task bundle"
+      ]
+    },
+    {
+      "path": "scripts/summarize_abm_results.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "a6087539b4555947582d8311a94a1bc2069c2043ee14f02a93699f469187ef55",
+      "emitted_sha256": "a6087539b4555947582d8311a94a1bc2069c2043ee14f02a93699f469187ef55",
+      "changes": []
+    },
+    {
+      "path": "src/config/defaults.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "f1b48288e4dccc74b06c252fca1b91d619b4977f0bd93657d6b16289f8a9bc30",
+      "emitted_sha256": "f1b48288e4dccc74b06c252fca1b91d619b4977f0bd93657d6b16289f8a9bc30",
+      "changes": []
+    },
+    {
+      "path": "src/data/abm_dataset.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "c07414154745ac57759006f613ee3a64a7fd8034533599ac5d33114200e953a3",
+      "emitted_sha256": "c07414154745ac57759006f613ee3a64a7fd8034533599ac5d33114200e953a3",
+      "changes": []
+    },
+    {
+      "path": "src/data/mars_dataset.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "f3b417aacdc1004bd3f2e1fd3ef7ab6c47ea76a97e5dc7ebebb630108ce3e3e7",
+      "emitted_sha256": "f3b417aacdc1004bd3f2e1fd3ef7ab6c47ea76a97e5dc7ebebb630108ce3e3e7",
+      "changes": []
+    },
+    {
+      "path": "src/data/preprocessing.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "37c570f2bad32ecee00778b546a7e7b6c18f28692c0b93e8b6eaf20250ae77a7",
+      "emitted_sha256": "37c570f2bad32ecee00778b546a7e7b6c18f28692c0b93e8b6eaf20250ae77a7",
+      "changes": []
+    },
+    {
+      "path": "src/models/combined.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "4efa5a8e190415681253bf119636e9eb2234d13aca806528a6900ecd7674bb7c",
+      "emitted_sha256": "da865e49b3a992f392d3741ff3e69876c8f61a7c4f2ff1cff539f5faba697f6d",
+      "changes": [
+        "retain DeepLobWithMultiAux only"
+      ]
+    },
+    {
+      "path": "src/models/deeplob.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "4f8293c67ac66a47618c71878f9cc666b7e2d1c13a6db4adb81be6ec34711e77",
+      "emitted_sha256": "4f8293c67ac66a47618c71878f9cc666b7e2d1c13a6db4adb81be6ec34711e77",
+      "changes": []
+    },
+    {
+      "path": "src/models/heads.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "3b4de6d272dafb0075209f3c52678cb5136ecd5b52fb244cea458ea4ab92df05",
+      "emitted_sha256": "3b4de6d272dafb0075209f3c52678cb5136ecd5b52fb244cea458ea4ab92df05",
+      "changes": []
+    },
+    {
+      "path": "src/training/multi_signal_aux_label.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "767cd6b742c566fee2d7130bb3d02de84d9c92e2f84716936c7bfc4990a2a1ac",
+      "emitted_sha256": "767cd6b742c566fee2d7130bb3d02de84d9c92e2f84716936c7bfc4990a2a1ac",
+      "changes": []
+    },
+    {
+      "path": "src/training/multi_signal_bundle.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "b4652acd1fdb995bc1ba47fa00eb79d610d6e6985d7b03bb0a34449fe4da68c3",
+      "emitted_sha256": "59755ad3baf6507d89cd5f9707d33bb94775f882d27e99c17b438cdb0cc98cf2",
+      "changes": [
+        "register only legacy_vnext; preserve active task ordering and weights"
+      ]
+    },
+    {
+      "path": "src/training/trainer.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "060b36547a42f8704d54e4eef3e3b946edfedbe04604fe375e0aaedb585d7f67",
+      "emitted_sha256": "a3079a45cfba2c8b66e0590dae2a424e9efb30b296a47d136d84670792b983ab",
+      "changes": [
+        "remove single-aux trainer and its imports"
+      ]
+    },
+    {
+      "path": "src/training/losses.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "d06bf5e1510d490d0d0f072407de18739431c83af1e876df91fc3398b7b41c30",
+      "emitted_sha256": "78b373e94ede6c31b80a5251faf512eb66d230cc4f32f3d16903861016863948",
+      "changes": [
+        "retain MultiSignalCombinedLoss only"
+      ]
+    },
+    {
+      "path": "src/training/metrics.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "0f0a47607ade3bf68b9bd7073b1dd0736cad5f88778b806b6e81aca5e32dd474",
+      "emitted_sha256": "0f0a47607ade3bf68b9bd7073b1dd0736cad5f88778b806b6e81aca5e32dd474",
+      "changes": []
+    },
+    {
+      "path": "src/ttt/adapt_lstm.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "21fa4fc72b91f1b368ca5d3a1c0f3ad498581bd9a5df5f58a30735956a1fae10",
+      "emitted_sha256": "c4201db86354ee3aec891de969c595d708b940dc0bf9024da0db05d5028ac667",
+      "changes": [
+        "retain shared parameter helpers at their original import path"
+      ]
+    },
+    {
+      "path": "src/ttt/infer_multisignal.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "d64e2aa5683af8418c9f7b1144828dee1876e31786be5f2c122b4c5754b7973a",
+      "emitted_sha256": "d64e2aa5683af8418c9f7b1144828dee1876e31786be5f2c122b4c5754b7973a",
+      "changes": []
+    },
+    {
+      "path": "src/ttt/multi_signal_adapter.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "8bfb8bf6029bef373719c5b37bbc464805cd0a388b32f33bf127cfbc73c47c15",
+      "emitted_sha256": "8bfb8bf6029bef373719c5b37bbc464805cd0a388b32f33bf127cfbc73c47c15",
+      "changes": []
+    },
+    {
+      "path": "src/ttt/shift_detection.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "630cd62c29c56853b65dc9fe0779fbcbac159b644d67f3a30611028d125b42a6",
+      "emitted_sha256": "630cd62c29c56853b65dc9fe0779fbcbac159b644d67f3a30611028d125b42a6",
+      "changes": []
+    },
+    {
+      "path": "src/ttt/lr_gating.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "aa8a701dcab02b671e4f86e5a9770752e2257761f049a77146927a9893c468a4",
+      "emitted_sha256": "aa8a701dcab02b671e4f86e5a9770752e2257761f049a77146927a9893c468a4",
+      "changes": []
+    },
+    {
+      "path": "tests/__init__.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "cd6e718664a217ce88f75768622e089b0b1146c21d119d93bb945a17ad73a5b4",
+      "emitted_sha256": "6b02e7fecc9f3a4e20ac8dd5f23f2264cf152c7d0051b401fce6300d436081e1",
+      "changes": []
+    },
+    {
+      "path": "tests/conftest.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "dd09ec7901a4cd7f4dc918f8550672d92971ea4f0cd40a5fb630e28a51acd2bb",
+      "emitted_sha256": "360caf9b815e9070f1a40521b57a77c73cd31869b369a764770bb91e0e2bad22",
+      "changes": []
+    },
+    {
+      "path": "tests/data/__init__.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "12aa89cd87413341039429ac57be6d3afa7528227d2d44f139c810629b836b98",
+      "emitted_sha256": "8e059283acc5c9963c8be5e35120a470fc97b2ddc96678125047d84b7bac7a19",
+      "changes": []
+    },
+    {
+      "path": "tests/data/helpers.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "a32ccf32e454275b08a729400738076d45702df411e7f9f98c63d84d93590ba3",
+      "emitted_sha256": "a32ccf32e454275b08a729400738076d45702df411e7f9f98c63d84d93590ba3",
+      "changes": []
+    },
+    {
+      "path": "tests/data/test_abm_dataset.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "8ebb4ccdd5412b74ffd010cb9f2de0997db94c2f7f650533dba9a4bb92984ec3",
+      "emitted_sha256": "8ebb4ccdd5412b74ffd010cb9f2de0997db94c2f7f650533dba9a4bb92984ec3",
+      "changes": []
+    },
+    {
+      "path": "tests/data/test_mars_dataset.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "8fbfabd557e88ac2ab7664a29a5cca3514c0961557aeb4fd08e80ee14d023f1f",
+      "emitted_sha256": "a3c4ba3f5c4e186aadcbd70243c40dd10e58971735efa5af4b50443829751d38",
+      "changes": []
+    },
+    {
+      "path": "tests/models/__init__.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "2684b26e0eae42bdeead5cef2b2f7776fdc08a0905691d201fa6b618101da4c1",
+      "emitted_sha256": "2684b26e0eae42bdeead5cef2b2f7776fdc08a0905691d201fa6b618101da4c1",
+      "changes": []
+    },
+    {
+      "path": "tests/models/test_deeplob.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "0baa44d7d04637bc12a8195a3880e0e3c048c566016bb1c06ee3afb6278f94c8",
+      "emitted_sha256": "0baa44d7d04637bc12a8195a3880e0e3c048c566016bb1c06ee3afb6278f94c8",
+      "changes": []
+    },
+    {
+      "path": "tests/models/test_heads.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "9c3a11cd8fd083b107c1bd8cb13f552a075ecb1c9909970ce51c92805eaa1fd6",
+      "emitted_sha256": "9c3a11cd8fd083b107c1bd8cb13f552a075ecb1c9909970ce51c92805eaa1fd6",
+      "changes": []
+    },
+    {
+      "path": "tests/models/test_combined.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "1552b51d4436e4cf183c48ea38860609c6165b9f1db155171d31e135dc7380ba",
+      "emitted_sha256": "6a4b768e48636a795de10264b297b115400ff048d70bd02c459fcb20cf82fc32",
+      "changes": [
+        "retain selected-method tests; omit tests for removed plans"
+      ]
+    },
+    {
+      "path": "tests/training/__init__.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "dccbd515b780cf22001844a645151373041246a61f52996b61307ead04480311",
+      "emitted_sha256": "dccbd515b780cf22001844a645151373041246a61f52996b61307ead04480311",
+      "changes": []
+    },
+    {
+      "path": "tests/training/test_multi_signal_aux_label.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "4ac3a8a7e4e364e2d960bc0a9a828ebcc2340c9b44260f4e4217b3061a700565",
+      "emitted_sha256": "d03718cdf5f0b8ad421b6a57fa7d04273faa7db29802d6e3f24fd2748133be41",
+      "changes": [
+        "retain selected-method tests; omit tests for removed plans"
+      ]
+    },
+    {
+      "path": "tests/training/test_multi_signal_trainer.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "baa3411749bd826c619af9d5206f175e253aa0fe142d6dbb64ebf9b399c98af9",
+      "emitted_sha256": "017017de032a0a93037d8d9489d1626538841454298ee39abe04492e89929bbd",
+      "changes": [
+        "retain selected-method tests; omit tests for removed plans"
+      ]
+    },
+    {
+      "path": "tests/training/test_losses.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "4c3deea684fee24491a5543e2b0092486cd82dab3bcf782cdb7f79fba2d9a8ef",
+      "emitted_sha256": "117fc64a8e535db2f6764a9a4774078b6aae0ee0f762bd1015e2239af0e507e7",
+      "changes": [
+        "retain selected-method tests; omit tests for removed plans"
+      ]
+    },
+    {
+      "path": "tests/training/test_metrics.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "dec9e7cfce148f9df39e537176c6ca247550667d4a87cd4d5d030dc8c4370b8b",
+      "emitted_sha256": "dec9e7cfce148f9df39e537176c6ca247550667d4a87cd4d5d030dc8c4370b8b",
+      "changes": []
+    },
+    {
+      "path": "tests/ttt/test_multi_signal_adapter.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "471da85355c227aa5b3980b349009bbb98f75923f8f72e1bb5d9b4fe634b1af0",
+      "emitted_sha256": "83b50076f8da4db3eb03c95ab9091246009e618f2e45dcf4b4b08dd4694a8a7b",
+      "changes": [
+        "retain selected-method tests; omit tests for removed plans"
+      ]
+    },
+    {
+      "path": "tests/ttt/test_shift_detection.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "5879b36d12fa945c621755c4b16c4974bfcf99f0c405ed47079865d2d70f8255",
+      "emitted_sha256": "5879b36d12fa945c621755c4b16c4974bfcf99f0c405ed47079865d2d70f8255",
+      "changes": []
+    },
+    {
+      "path": "tests/scripts/test_abm_common.py",
+      "source_commit": "805270305b5d9f2663a48fab64b3d22c5345443e",
+      "source_kind": "publication_snapshot",
+      "original_sha256": "1cab5bac3f796357f12c5cf382c09e9eead13ac577f40fea847b151e19df683b",
+      "emitted_sha256": "1cab5bac3f796357f12c5cf382c09e9eead13ac577f40fea847b151e19df683b",
+      "changes": []
+    },
+    {
+      "path": "scripts/final_seed1337.py",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "779a15014a5b9a72335dff81583cda749f06ce442b39103fc1277de8bdbd0cc8",
+      "emitted_sha256": "632875cedb089d2284420dc8eeef9494630fda16aaff5e8f13f93f1f67031b7f",
+      "changes": [
+        "submit only19 numerical GPU jobs; aggregate on CPU; pin submitted checkout; use package-relative defaults"
+      ]
+    },
+    {
+      "path": "scripts/final_seed1337_exec.py",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "6c8778c43425694bd2c3b3923bc8d2d468ae48a6fa56e157e4c9f563b4574a81",
+      "emitted_sha256": "6c8778c43425694bd2c3b3923bc8d2d468ae48a6fa56e157e4c9f563b4574a81",
+      "changes": []
+    },
+    {
+      "path": "scripts/compare_final_seed1337.py",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "c8a33b8c2494cff4a9ca524c394ebe5d117b4e81163359cb6e977fae018fa7c3",
+      "emitted_sha256": "c8a33b8c2494cff4a9ca524c394ebe5d117b4e81163359cb6e977fae018fa7c3",
+      "changes": []
+    },
+    {
+      "path": "scripts/audit_abm_raw_outputs.py",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "3a9a418404f7b7de971eb9a2884d72411eb64974e878f881959e7e85e5d52d87",
+      "emitted_sha256": "3a9a418404f7b7de971eb9a2884d72411eb64974e878f881959e7e85e5d52d87",
+      "changes": []
+    },
+    {
+      "path": "configs/final_seed1337.json",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "a7b0edc35ce4c7c0de8a873f6e01762fe1a58367edb4f293034dc6436f15ccb3",
+      "emitted_sha256": "a7b0edc35ce4c7c0de8a873f6e01762fe1a58367edb4f293034dc6436f15ccb3",
+      "changes": []
+    },
+    {
+      "path": "roihu/runtime.sh",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "19ff007c9f10c5f076a27ed10357a7747ba7c7430d06dd4c63f407e4a52d42ff",
+      "emitted_sha256": "19ff007c9f10c5f076a27ed10357a7747ba7c7430d06dd4c63f407e4a52d42ff",
+      "changes": []
+    },
+    {
+      "path": "roihu/install_uv.sh",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "113e087ed74755c729cf19aec6552177ddad248bfedb7778104d316bc251997f",
+      "emitted_sha256": "113e087ed74755c729cf19aec6552177ddad248bfedb7778104d316bc251997f",
+      "changes": []
+    },
+    {
+      "path": "roihu/job.slurm",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "23c6b063bdcc19806fd90dd747ad6176c502b918468d41ee6c8518ce0fafc750",
+      "emitted_sha256": "fa7475d3bb8d4774a413bebadbc5cb368efa06e70108928e79c4463ec711c783",
+      "changes": [
+        "pin GPU mode and PyTorch2.10 independently of inherited host probe environment"
+      ]
+    },
+    {
+      "path": "roihu/preflight.slurm",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "d5f696280e267a5b63ea81a598b497d38e17b0b568246b3e736bd1f45dc21b41",
+      "emitted_sha256": "a754eeb2a300cc209f48f9f1fd694a6c7544b7ce063aafa82bdd4208e99d84e6",
+      "changes": [
+        "separate new preflight output from archived run environment"
+      ]
+    },
+    {
+      "path": "roihu/sync_committed.sh",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "aa2c2dee004128ad38132820e49bfdb8acbadcb26d75666025edf8b1c2547181",
+      "emitted_sha256": "3dccdaa68fde6f9ad2245986429caa5036825aa1e5cb52f4af19ea00c4fd8384",
+      "changes": [
+        "deploy final source/data/vendor/uv inputs; omit historical experiment result trees"
+      ]
+    },
+    {
+      "path": "docs/roihu_ssh.md",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "947c0910cd7900a5c032483b26236aad7abe573a11756807a6bb736ce058644f",
+      "emitted_sha256": "ec1b4504e7e9b9656ab9867cb311790a244a9524094e81a274c6c55652a42e33",
+      "changes": [
+        "update connection notes for the deployed ABM dataset and migrated Roihu runtime"
+      ]
+    },
+    {
+      "path": "tests/scripts/test_compare_final_seed1337.py",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "d10ff59af3434c213881561a470049e9dd2dbecca717af9054e78f2e69d25f82",
+      "emitted_sha256": "d10ff59af3434c213881561a470049e9dd2dbecca717af9054e78f2e69d25f82",
+      "changes": []
+    },
+    {
+      "path": "tests/scripts/test_final_seed1337.py",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "37848df7d7c59552b3d62a5099b372fbc6ff79232291243f5cced21e0e1f1bca",
+      "emitted_sha256": "37848df7d7c59552b3d62a5099b372fbc6ff79232291243f5cced21e0e1f1bca",
+      "changes": []
+    },
+    {
+      "path": "tests/scripts/test_audit_abm_raw_outputs.py",
+      "source_commit": "b2a23a44df6bb728aa04637689e7d39fffd38466",
+      "source_kind": "modern_Roihu_or_verification_support",
+      "original_sha256": "c10418ba6b69b5ef83b7b02b40fc8e3a9e8dec91aad2b28e4a32a1b1cd5e02ab",
+      "emitted_sha256": "c10418ba6b69b5ef83b7b02b40fc8e3a9e8dec91aad2b28e4a32a1b1cd5e02ab",
+      "changes": []
+    },
+    {
+      "path": "scripts/verify_historical_metrics.py",
+      "source_commit": "21ee5c5da65d230263a269fe9d57041151f9db3e",
+      "source_kind": "independent_release_verification_support",
+      "original_sha256": "e5ee81754e08b5464b53ed50e8b2e772c0f3c39addd0cffed7710ffc3b3ccdf7",
+      "emitted_sha256": "e5ee81754e08b5464b53ed50e8b2e772c0f3c39addd0cffed7710ffc3b3ccdf7",
+      "changes": []
+    }
+  ],
+  "assembly_tool": {
+    "source_commit": "21ee5c5da65d230263a269fe9d57041151f9db3e",
+    "path": "scripts/build_historical_seed1337_release.py",
+    "sha256": "75b43aac988a198a43b72849dad745fbae85b846327b85ad2817a7cdcbf6b442"
+  },
+  "initializers": {
+    "src/__init__.py": "\"\"\"Selected DeepLOB multi-signal TTT implementation.\"\"\"\n",
+    "scripts/__init__.py": "\"\"\"Final ABM experiment entry points.\"\"\"\n",
+    "src/config/__init__.py": "\"\"\"Frozen configuration defaults.\"\"\"\n",
+    "src/data/__init__.py": "from src.data.abm_dataset import AbmDataset\nfrom src.data.mars_dataset import MarsDataset\n",
+    "src/models/__init__.py": "from src.models.combined import DeepLobWithMultiAux\n",
+    "src/training/__init__.py": "\"\"\"Multi-signal training utilities.\"\"\"\n",
+    "src/ttt/__init__.py": "\"\"\"Sequential multi-signal test-time adaptation.\"\"\"\n"
+  },
+  "documentation": {
+    "path": "README.md",
+    "source_commit": "21ee5c5da65d230263a269fe9d57041151f9db3e",
+    "source_path": "docs/final_seed1337_README.draft.md",
+    "sha256": "46b31b35a29547a480d1a8f7344e06f7c3b3b9e05a8a0b3aefc1a1451bca1e6c"
+  }
+}

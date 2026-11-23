@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+test_artifacts/
+new_results/
+tools/
+.env
+results/**/ttt_results_*.json
